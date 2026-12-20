@@ -1,0 +1,265 @@
+[
+  {
+    "name": "mixed_full_rank",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      2,
+      4,
+      8
+    ],
+    "f": [
+      8,
+      6,
+      2
+    ],
+    "expected": "finite",
+    "oracle": {
+      "status": "finite",
+      "optimum": -0.0,
+      "direction": [
+        -0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "name": "finite_without_mixed_rows",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      3,
+      0,
+      9,
+      0
+    ],
+    "f": [
+      0,
+      7,
+      0,
+      1
+    ],
+    "expected": "finite",
+    "oracle": {
+      "status": "finite",
+      "optimum": -0.0,
+      "direction": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "name": "complete_separation",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      0,
+      10
+    ],
+    "f": [
+      10,
+      0
+    ],
+    "expected": "separated",
+    "oracle": {
+      "status": "separated",
+      "optimum": 2.0,
+      "direction": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "name": "quasi_separation",
+    "x": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      5,
+      10
+    ],
+    "f": [
+      5,
+      0
+    ],
+    "expected": "separated",
+    "oracle": {
+      "status": "separated",
+      "optimum": 1.0,
+      "direction": [
+        -0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "name": "all_success",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      4,
+      9
+    ],
+    "f": [
+      0,
+      0
+    ],
+    "expected": "separated",
+    "oracle": {
+      "status": "separated",
+      "optimum": 2.0,
+      "direction": [
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "name": "all_failure",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      0,
+      0
+    ],
+    "f": [
+      4,
+      9
+    ],
+    "expected": "separated",
+    "oracle": {
+      "status": "separated",
+      "optimum": 2.0,
+      "direction": [
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "name": "aliased_columns",
+    "x": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "s": [
+      2,
+      4,
+      8
+    ],
+    "f": [
+      8,
+      6,
+      2
+    ],
+    "expected": "rank_deficient",
+    "oracle": {
+      "status": "rank_deficient",
+      "optimum": null
+    }
+  },
+  {
+    "name": "tiny_positive_is_mixed",
+    "x": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "s": [
+      1e-14,
+      10
+    ],
+    "f": [
+      10,
+      1e-14
+    ],
+    "expected": "finite",
+    "oracle": {
+      "status": "finite",
+      "optimum": -0.0,
+      "direction": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+]

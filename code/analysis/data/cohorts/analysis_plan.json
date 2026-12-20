@@ -1,0 +1,182 @@
+{
+  "task": "T2 sampling frame: stablecoin-ranked and mixed cohorts",
+  "fixed": "2026-11-06, before any roster was built and before any cohort outcome was computed",
+  "run_before_this_file": "Only a schema probe (t02_probe_schema.R, job 13779377): column names, types, row counts.",
+  "added_after_results_rule": "Anything added after results carries added_after_results=true or the words 'added after results'.",
+
+  "question": "Full-period Ether ranking can favour active intermediaries. Do the descriptive findings change when the 1,000 addresses are selected on stablecoin activity, or on a prespecified mix of Ether and stablecoin activity?",
+  "claims_read_against": {
+    "C1": "near-balance share of stablecoin-active wallet-weeks",
+    "C2": "departure shares of all recorded inflow, overall and by category",
+    "C3": "departure beyond the five largest recipients",
+    "C6_observed_part": "same-block share of DeFi and bridges"
+  },
+  "not_touched": "Fitted contrasts C4, C5, C7, C8, C9. No weekly mixed model is refit here. The report states whether the descriptive outcomes call for one; a later step decides.",
+
+  "limits_stated_whatever_the_numbers": [
+    "A stablecoin-selected sample changes the participation target. Every member uses stablecoins by construction, so it cannot validate stablecoin participation among Ether-selected addresses.",
+    "Retrospective selection remains: every cohort is ranked on the same 2020-2024 window its outcomes are measured on. Early-period selection is not used (sparse coverage, per the work order).",
+    "Different cohorts are different targets. Cohort contrasts are descriptive. They are not same-target paired equivalence tests, and a small difference does not establish equivalence.",
+    "Whole-wallet intervals treat addresses as independent and condition on the observed calendar and the realized selection. They carry no uncertainty for rank selection itself."
+  ],
+
+  "existing_ranking_search": {
+    "searched": ["code/", "ondemand_jobs/", "cluster $M and $R listings"],
+    "found": [
+      "code/top1000_wallets/select_top1000_wallets.R defines stablecoin rankings on 7 coins, the raw extract and the buggy amount column; its output directory $M/top1000 does not exist on the cluster.",
+      "code/wallets_grouped_by_activity/wallet_counts_at_each_stablecoin_{number,total}.rds are histograms of counts with no addresses.",
+      "$M/top2000/ holds the Ether ranking only."
+    ],
+    "conclusion": "No certified stablecoin ranking exists, in agreement with concerns_inventory.md. The ranking here is new."
+  },
+
+  "params": {
+    "roster_n": 1000,
+    "win_lo": "2020-01-01",
+    "win_hi": "2025-01-01",
+    "week_lo": "2020-01-06",
+    "week_hi": "2024-12-23",
+    "floor_usd": 1,
+    "eps": 1e-6,
+    "near_cut": 0.1,
+    "leg_cap_usd": 1e12,
+    "zero_address": "0x0000000000000000000000000000000000000000",
+    "sentinels": ["0x0000000000000000000000000000000000000000", "0x000000000000000000000000000000000000dead"],
+    "erc20_dedup_set_md5": "f35e7e69db96e8c7f5e018b2a8773bc0",
+    "ether_metric_file": "$R/roster_dedup_full/wallet_activity_dedup_full.parquet",
+    "ether_metric_file_md5": "e509e27a8b7f6b6036beacb3fcdb644e",
+    "ether_metric_column": "tx_total_nodc_floor",
+    "baseline_roster": "$R/roster_dedup/p1_roster_dedup.rds",
+    "baseline_roster_md5": "d0514bdd66c2b044b8684b975cb632e2",
+    "lower_band_roster": "$R/roster_dedup/tail_band_floor_dedup.rds"
+  },
+
+  "definitions": {
+    "window": "[2020-01-01, 2025-01-01) UTC, the whole study period, for ranking and outcomes alike",
+    "tokens": "The paper's 19 stablecoins (SC_COINS), matched by contract address, canonical decimals, $1 per token, depegs included",
+    "rows": "$ETH/erc20_dedup, set md5 f35e7e69: one row per exact key (block, transaction hash, token, sender, receiver, raw value as text). No log index. multiplicity is ignored except in the raw-row gate",
+    "value": "raw_value / 10^decimals, raw value > 0",
+    "threshold": "A leg is eligible if its par value is at least $1",
+    "incidence": "An eligible row gives one incidence to its sender and one to its receiver. A self-transfer therefore gives its address two, as P1's Ether query does",
+    "size": "Exactly 1,000 addresses after sentinels are dropped",
+    "sentinels": "The zero address and 0x...dead get no slot, as in the baseline. WETH and token contracts stay eligible",
+    "ties": "Metric first, then address ascending, so the ranking is a total order",
+    "mints_burns_zero_address": "A row with the zero address at one end stays in the weekly and holding flows of its other party, exactly as in the baseline panel and FIFO. It counts as an incidence for that party in the count metric, because the outcomes treat it as ordinary flow and P1 counts null-address legs for the other party. The report states how many members would change if mint and burn legs were left out of the count metric (membership only, no outcomes).",
+    "implausible_amounts": "Coverage work found zero-address alUSD legs with raw values near 2^256, about $4e22 in total. A leg with par value above $1e12 is not a dollar amount: that bound exceeds the combined supply of all 19 tokens on any date in the window. Such legs are removed from every T2 ranking metric, weekly stream and FIFO event, and their count, dollars and affected wallets are reported per cohort. Gate: the screen removes nothing on the baseline roster, whose largest certified leg is $5.31bn. The certified coverage script is run unmodified and reads dollar shares excluding mints and burns, as it always has."
+  },
+
+  "cohorts": {
+    "reading_priority": ["sc_count", "mixed_ranksum", "sc_usd"],
+    "sc_count": {
+      "role": "primary",
+      "rule": "Top 1,000 addresses by count of stablecoin transfer incidences of at least $1."
+    },
+    "mixed_ranksum": {
+      "role": "mixed",
+      "rule": "Lowest rank_E + rank_S over the frame. E is the baseline's own metric tx_total_nodc_floor (native-Ether incidences of at least $1 at the weekly price on deduplicated traces, delegatecall excluded, wrapping legs retained). S is the sc_count metric. The frame is every address with at least one eligible incidence in either series, less sentinels. rank_X(a) = 1 + #{b in frame : X(b) > X(a)}, so an address with zero on one series takes the last rank on that series. Score ties go to the lower address. The report gives the frame size, the score at the cutoff and the number of ties there."
+    },
+    "sc_usd": {
+      "role": "secondary",
+      "rule": "Top 1,000 by total flow in dollars: par value of eligible legs, sender plus receiver side, excluding legs with the zero address at one end. DAI and alUSD flash mints would otherwise rank flash borrowers on amounts that were never transferred between parties."
+    },
+    "baseline": {
+      "role": "reference",
+      "rule": "$R/roster_dedup/p1_roster_dedup.rds, the 1,000 Ether-ranked addresses of the paper."
+    },
+    "union_cohort": "Not built. It would change sample size and is unnecessary while each ranked cohort exists."
+  },
+
+  "outcomes": {
+    "weekly_E1": {
+      "source": "The stage, with the panel's definitions",
+      "grid": "Monday weeks 2020-01-06 .. 2024-12-23 (260 weeks, the panel's grid)",
+      "streams": "in0, out0: par value of all legs received and sent, self-transfers on both sides as in the panel. in1, out1: the same over legs of at least $1.",
+      "active": "H_S = 1 iff in1 + out1 > 0. Each active week counts once.",
+      "imbalance": "R1 = |in1 - out1| / (in1 + out1), R0 = |in0 - out0| / (in0 + out0). I = 0 if R0 <= 1e-6 or R1 <= 1e-6 (the offsetting recode, before or after the filter). Otherwise I = R1.",
+      "principal_outcome_1": "Near-balance share = active weeks with I < 0.1 / active weeks, weeks equally weighted.",
+      "also": ["median I", "mean I", "Pr(I = 0)", "Pr(I = 1)", "median total flow", "net-inflow share of weeks with I > 0", "active weeks", "wallets with at least one active week"],
+      "cuts": ["overall", "category", "calendar year", "overlap with the baseline roster"],
+      "medians": "Medians carry no interval.",
+      "observation_periods": "The 28-week periods are not built. They need the Ether streams, enter no outcome above, and matter only to the participation target this design cannot address."
+    },
+    "holding_E2": {
+      "machinery": "code/stablecoin_holding/sc_holding_collect.R (md5 f3529fc7), unmodified, NETTING=tx_block, on events drawn from the same rows with the collector's own filters: all legs with raw value above 0 (no $1 floor), self-transfers excluded, pre-window legs setting the opening stock. Roster subsets run separately because FIFO partitions are wallet by token, which makes the split exact and keeps each run under 60 GB.",
+      "denominator": "All recorded in-window inflow.",
+      "numerators": "Matched dollars with duration at most h, opening stock excluded.",
+      "principal_outcome_2": "Seven-day share.",
+      "also": ["same-block share (duration-0 pieces)", "same-transaction share", "1-hour share", "24-hour share", "30-day share", "still-held share", "anomalous share", "terminal unfunded outflow"],
+      "cuts": ["overall", "category"],
+      "top_five": "The five largest recipients' share of inflow and the seven-day share without them, identities fixed at the full-sample five of each cohort."
+    },
+    "coverage": "code/network_coverage/network_sc_coverage.R (md5 6bc576ab), unmodified, one run per roster. Share of network stablecoin dollars and transfer records touching the cohort, deduplicated, at least $1, excluding mints and burns: the paper's 37.7% and 39.7% definition. Panel-to-panel share and token and year cuts come from the same file. Also the share of all eligible Ether incidences and of all eligible stablecoin incidences held by each roster.",
+    "overlap": "Pairwise counts and Jaccard index among the four rosters, and the Ether rank distribution of each cohort.",
+    "composition": "Address counts, active weeks and inflow dollars by category, and the count of Unidentified addresses and their share of weeks and dollars."
+  },
+
+  "classification": {
+    "rule": "The same rule on the same frozen inputs: code/wallet_roles/wallet_roles.R on the frozen label files, then p6_apply_manual.R with Ben's four manual relabels.",
+    "wallet_roles_md5": "565ada705c73dfd5f6025cf73e27d0ce",
+    "apply_manual_md5": "fe00f7e7efff43120724b35a044de52b",
+    "manual_csv_md5": "0207040530097593f8496377459a86c4",
+    "label_cache": "$R/roster_final/p6/label_cache",
+    "label_md5": {
+      "combinedAccountLabels.json": "1365a775d69ba4dfbc623f762c4be1f2",
+      "combinedTokenLabels.json": "6dfe1b706558338efe792acc097fcefa",
+      "dawsbot_accounts.csv": "d363f68ee6f5b7a05a2213a15041f77f"
+    },
+    "new_addresses": "No new hand labels: Ben accepted the automatic roles for entrants on 2026-10-06, and assignment outside the closed list by inspection is exactly what the paper rules out. New addresses with no label stay Unidentified, and that count is stated per cohort."
+  },
+
+  "inference": {
+    "method": "Whole-wallet bootstrap, resampling addresses with replacement within category, with category sizes fixed. Addresses with no activity stay in the resampling. Percentile intervals, type 7, nominal 95%, pointwise.",
+    "B": 20000,
+    "probs": [0.025, 0.975],
+    "rng": ["Mersenne-Twister", "Inversion", "Rejection"],
+    "draws": "rmultinom",
+    "seed_levels": 20261106,
+    "seed_contrasts": 20261206,
+    "k": { "baseline": 1, "sc_count": 2, "mixed_ranksum": 3, "sc_usd": 4 },
+    "seed_rule": "Levels use seed_levels + k. Contrasts against the baseline use seed_contrasts + k. Contrasts resample the union of the two rosters within category by membership pattern, so an address on both rosters carries the same weight in both shares.",
+    "interval_quantities": ["near_balance", "i_zero", "i_one", "same_block", "within_24h", "within_7d", "still_held"],
+    "interval_cuts": "Each overall and within category, plus within_7d excluding the top five.",
+    "contrast_quantities": ["near_balance", "same_block", "within_24h", "within_7d"],
+    "multiplicity": "No adjustment: these are descriptive and the count of intervals is stated.",
+    "merge_check": "Every merge prints replicate mean minus estimate over SD and whether the estimate lies inside its interval."
+  },
+
+  "change_rule": {
+    "per_finding": [
+      { "id": "F1", "finding": "Near-balance weeks are the majority", "source": "C1", "quantity": "near_balance", "holds": "share > 0.5 and lower bound > 0.5", "otherwise": "point only if share > 0.5 with lower bound <= 0.5; does not hold if share <= 0.5" },
+      { "id": "F2", "finding": "Most inflow leaves within seven days", "source": "C2", "quantity": "within_7d", "holds": "share > 0.5 and lower bound > 0.5", "otherwise": "as F1" },
+      { "id": "F3", "finding": "Rapid departure beyond the largest recipients", "source": "C3", "quantity": "within_7d excluding the top five", "holds": "share > 0.5 and lower bound > 0.5", "otherwise": "as F1" },
+      { "id": "F4", "finding": "Market makers depart faster than exchanges", "source": "C2", "quantity": "within_7d, Market maker minus Centralized exchange", "holds": "difference > 0 and the within-cohort difference interval is above zero", "otherwise": "point only, or reversed" },
+      { "id": "F5", "finding": "DeFi and token contracts turn over largely in the arrival block; bridges much less", "source": "C6", "quantity": "same_block, DeFi protocol minus Bridge", "holds": "difference > 0 and the within-cohort difference interval is above zero", "otherwise": "point only, or reversed" }
+    ],
+    "level_changes": {
+      "quantities": ["near_balance", "same_block", "within_24h", "within_7d"],
+      "margin_points": 2,
+      "margin_source": "The exploratory working margin of stability_20261104, used descriptively.",
+      "differs": "Point difference from the baseline at least 2 percentage points and the contrast interval excludes zero.",
+      "unresolved": "Point difference at least 2 points but the interval includes zero.",
+      "within": "Within 2 points in point estimate otherwise. This label is not equivalence."
+    }
+  },
+
+  "gates": [
+    { "id": "G1", "check": "The extract's set md5 and every month file's md5", "reference": "_MANIFEST.txt, f35e7e69" },
+    { "id": "G2", "check": "The stage reproduces network legs (exact) and dollars (1e-9 relative), raw and deduplicated, with and without the floor, with and without mints and burns, pooled, by token and by year", "reference": "$M/network_coverage_dd/network_sc_coverage.csv (d9f85872)" },
+    { "id": "G3a", "check": "The ranking source reproduces the baseline and band rosters, in order", "reference": "p1_roster_dedup.rds (d0514bdd), tail_band_floor_dedup.rds" },
+    { "id": "G3b", "check": "Stablecoin incidences per address equal SUM(stable_count) in the certified chunks, for every address those chunks hold", "reference": "$M/tokenfix_nodc_floor1_dd/chunks" },
+    { "id": "G3c", "check": "The sum of incidences over addresses equals twice the eligible rows counted directly from the stage", "reference": "stage" },
+    { "id": "G3d", "check": "Every roster has 1,000 distinct valid addresses and no sentinel", "reference": "rosters" },
+    { "id": "G4", "check": "The classifier rerun reproduces role, memo group and rule for all 1,000 baseline addresses", "reference": "$ROLES (978de708)" },
+    { "id": "G5a", "check": "Baseline: 49,617 active weeks, 34,810 near-balance, share 0.701574057278755; each wallet-week agrees with the panel", "reference": "$HIER/hier_panel.rds (73c24db7)" },
+    { "id": "G5b", "check": "Lower band: 231,258 active weeks, 133,592 near-balance, share about 0.5777; each wallet's counts agree", "reference": "hierarchy_band_floor_bal_dd/hier_panel.rds, wallet_counts.csv" },
+    { "id": "G6", "check": "Baseline coverage reproduces the certified file: 37.67% of dollars, 39.66% of records, panel-receiver dollars $5,768,359,149,030.22, per-side legs 162,083,380", "reference": "network_sc_coverage.csv" },
+    { "id": "G7a", "check": "Baseline events reproduce the certified file per wallet, token and direction: 164,542,208 events, 2,458,828 pre-window", "reference": "$EVENTS (56952e48)" },
+    { "id": "G7b", "check": "Baseline holding: inflow $5,768.4bn, seven-day 90.3%, 24-hour 68.4%, same-block 31.3%; each wallet-token pair agrees with the certified pieces, to 1e-9 of the pair's gross flow", "reference": "$SCN/sc_fifo_chunks, sc_wallet_summary.csv (6eaaa7d6)" },
+    { "id": "G7c", "check": "Every subset's collector passes its own netting and conservation gates; each cohort's inflow equals the total computed directly from the stage", "reference": "collector, stage" },
+    { "id": "G8", "check": "Baseline wallet-level near-balance counts and bootstrap agree with stability_20261104: same counts, and the interval at its tail probability within Monte Carlo error", "reference": "wallet_counts.csv, observed_share_levels.csv" }
+  ],
+  "read_order": "The cohorts are only read after G1-G8 pass on the baseline and the band."
+}

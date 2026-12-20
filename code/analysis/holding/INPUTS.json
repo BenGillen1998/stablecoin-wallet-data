@@ -1,0 +1,653 @@
+{
+  "scope": "External artifact names, locations and content hashes only; no transaction/label/result rows distributed",
+  "contracts": [
+    {
+      "target": "immediate_departure_20261123/aggregation/input_pins.csv",
+      "schema": [
+        "name",
+        "path",
+        "md5"
+      ],
+      "rows": [
+        {
+          "name": "events",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/events/sc_events.parquet",
+          "md5": "c54d8080ead0f687478e0ddc04268e33"
+        },
+        {
+          "name": "holding_prepared",
+          "path": "${STABLECOIN_DATA_ROOT}/transaction_fifo_20261123/baseline/prepared.rds",
+          "md5": "4738f24d933c70bbd09e18bd625739b1"
+        },
+        {
+          "name": "fifo_boot",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft/aft_boot.rds",
+          "md5": "c44f184c94b767a144021f4400869458"
+        },
+        {
+          "name": "older_boot",
+          "path": "${STABLECOIN_DATA_ROOT}/transaction_fifo_20261123/baseline/results/aft_boot.rds",
+          "md5": "f09bfd2494af390ec33b09206a26c06b"
+        },
+        {
+          "name": "fifo_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_exit.parquet",
+          "md5": "f373a962e918d3324134318f07e661d4"
+        },
+        {
+          "name": "fifo_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_cens.parquet",
+          "md5": "6a88f85e0150a1a1bd79f720f46d9686"
+        },
+        {
+          "name": "fifo_wallet_year",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_wallet_year.parquet",
+          "md5": "5485226609a1b972da48ecd832d664ca"
+        },
+        {
+          "name": "piece_manifest",
+          "path": "${STABLECOIN_DATA_ROOT}/transaction_fifo_20261123/supplemental/bins/pieces_manifest.csv",
+          "md5": "27e3361cc144c98ba95c5aae46c47a03"
+        }
+      ]
+    },
+    {
+      "target": "immediate_departure_20261123/model_input.csv",
+      "schema": [
+        "name",
+        "path",
+        "md5"
+      ],
+      "rows": [
+        {
+          "name": "aggregation_prepared",
+          "path": "${STABLECOIN_DATA_ROOT}/immediate_departure_20261123/aggregation_v2/prepared.rds",
+          "md5": "5290f75e975e89ef8bc9ffe0c8bd107d"
+        },
+        {
+          "name": "aggregation_output_manifest",
+          "path": "${STABLECOIN_DATA_ROOT}/immediate_departure_20261123/aggregation_v2/output_manifest.csv",
+          "md5": "be98cbccf3f9e872ef10b58c7bd1f7c2"
+        },
+        {
+          "name": "aggregation_complete",
+          "path": "${STABLECOIN_DATA_ROOT}/immediate_departure_20261123/aggregation_v2/COMPLETE",
+          "md5": "e0c374286be264c6be91ad79c82ea008"
+        }
+      ]
+    },
+    {
+      "target": "holding_zero_overnight_20261123/accounting_input_manifest.csv",
+      "schema": [
+        "name",
+        "path",
+        "md5"
+      ],
+      "rows": [
+        {
+          "name": "zero_prepared",
+          "path": "${STABLECOIN_DATA_ROOT}/immediate_departure_20261123/model_v2/prepared.rds",
+          "md5": "63647b2c27f23ddbc64d3b3b3c302b30"
+        },
+        {
+          "name": "holding_prepared",
+          "path": "${STABLECOIN_DATA_ROOT}/transaction_fifo_20261123/baseline/prepared.rds",
+          "md5": "4738f24d933c70bbd09e18bd625739b1"
+        },
+        {
+          "name": "supplemental",
+          "path": "${STABLECOIN_DATA_ROOT}/transaction_fifo_20261123/supplemental/prepared/supplemental.rds",
+          "md5": "6d76fc1be2d8925902ac38063482567f"
+        },
+        {
+          "name": "old_family",
+          "path": "${STABLECOIN_DATA_ROOT}/corrected_update_20261107/p5/point/point_fits.rds",
+          "md5": "513b087b64c4b6b06baf313180543efb"
+        },
+        {
+          "name": "old_aft",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft/aft_boot.rds",
+          "md5": "c44f184c94b767a144021f4400869458"
+        },
+        {
+          "name": "stock",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/sc_init_balance.csv",
+          "md5": "b527e6f0f1867897f1422fda334cf9dd"
+        },
+        {
+          "name": "FIFO_BASE_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_exit.parquet",
+          "md5": "f373a962e918d3324134318f07e661d4"
+        },
+        {
+          "name": "FIFO_BASE_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_cens.parquet",
+          "md5": "6a88f85e0150a1a1bd79f720f46d9686"
+        },
+        {
+          "name": "FIFO_BASE_wallet_year",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t04/gfix_ab/net/aft_agg/agg_wallet_year.parquet",
+          "md5": "5485226609a1b972da48ecd832d664ca"
+        },
+        {
+          "name": "LIFO_S1_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/LIFO_S1/agg_exit.parquet",
+          "md5": "137677854aa189931ba0958742dd3014"
+        },
+        {
+          "name": "LIFO_S1_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/LIFO_S1/agg_cens.parquet",
+          "md5": "61b63bbbde719384c5e1ad9eec9199b4"
+        },
+        {
+          "name": "LIFO_S1_wallet_year",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/LIFO_S1/agg_wallet_year.parquet",
+          "md5": "d26edf66ecd18496e2e8203d83fed9ee"
+        },
+        {
+          "name": "OLDER_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/OLDER/agg_exit.parquet",
+          "md5": "77dbb8d3b98cc58193737e83c4191c9f"
+        },
+        {
+          "name": "OLDER_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/OLDER/agg_cens.parquet",
+          "md5": "5204e0818f5e5d00b6127781a5012bd9"
+        },
+        {
+          "name": "OLDER_wallet_year",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/agg/OLDER/agg_wallet_year.parquet",
+          "md5": "bcf1cd9c5bdf0e467796559fbf21c790"
+        },
+        {
+          "name": "blocks_001",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_001_blocks.parquet",
+          "md5": "1303951c1f61e20a2e9fe41604cfe01f"
+        },
+        {
+          "name": "PROP_S1_001_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_001_exit.parquet",
+          "md5": "f7a85af3280404ad587606363c9fc758"
+        },
+        {
+          "name": "PROP_S1_001_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_001_cens.parquet",
+          "md5": "5d1a16f1586e5f996c721308f7c5d84b"
+        },
+        {
+          "name": "PROP_S1_001_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_001_wy.parquet",
+          "md5": "243c0285a79a2f3c66fe38d2e0647df6"
+        },
+        {
+          "name": "blocks_002",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_002_blocks.parquet",
+          "md5": "5ab179d8840fa5eaa740f04992b2d027"
+        },
+        {
+          "name": "PROP_S1_002_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_002_exit.parquet",
+          "md5": "a5970f494233890abbc923963141a3a4"
+        },
+        {
+          "name": "PROP_S1_002_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_002_cens.parquet",
+          "md5": "3120f268d36385b5b6eef6ea5962f130"
+        },
+        {
+          "name": "PROP_S1_002_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_002_wy.parquet",
+          "md5": "1eb7a4bff6e26bb38b68bc0c3e71de4a"
+        },
+        {
+          "name": "blocks_003",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_003_blocks.parquet",
+          "md5": "5546bb2f63f2cdd2950ca33bfa215920"
+        },
+        {
+          "name": "PROP_S1_003_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_003_exit.parquet",
+          "md5": "1d1aeff91bd87db16d6b6385691f236c"
+        },
+        {
+          "name": "PROP_S1_003_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_003_cens.parquet",
+          "md5": "3cb0dc82f6e4e409c2a2f8ea87eaff63"
+        },
+        {
+          "name": "PROP_S1_003_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_003_wy.parquet",
+          "md5": "c588d1428e26f61b75af6efe344f87d2"
+        },
+        {
+          "name": "blocks_004",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_004_blocks.parquet",
+          "md5": "6f1fbadfc1f2894f859bdab74c0ea686"
+        },
+        {
+          "name": "PROP_S1_004_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_004_exit.parquet",
+          "md5": "ea57325f51b5db00b565c6616410671f"
+        },
+        {
+          "name": "PROP_S1_004_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_004_cens.parquet",
+          "md5": "9315305a8073b7523808d62a40b513bb"
+        },
+        {
+          "name": "PROP_S1_004_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_004_wy.parquet",
+          "md5": "d11083b9b2a1ee635505ed63bfd865f5"
+        },
+        {
+          "name": "blocks_005",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_005_blocks.parquet",
+          "md5": "5848b025cdb295ac9124941ccab7f6f8"
+        },
+        {
+          "name": "PROP_S1_005_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_005_exit.parquet",
+          "md5": "db89cb5cd386df63e3b2fd172939ee95"
+        },
+        {
+          "name": "PROP_S1_005_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_005_cens.parquet",
+          "md5": "a11abef724561e77018b026bff21af2a"
+        },
+        {
+          "name": "PROP_S1_005_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_005_wy.parquet",
+          "md5": "42168d3572c3f4d1b45e56936e986a24"
+        },
+        {
+          "name": "blocks_006",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_006_blocks.parquet",
+          "md5": "1a58dc70d6d4f49e9fda76c091903f06"
+        },
+        {
+          "name": "PROP_S1_006_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_006_exit.parquet",
+          "md5": "7adfc239efed4961d9941ffc16b8d518"
+        },
+        {
+          "name": "PROP_S1_006_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_006_cens.parquet",
+          "md5": "0d88011a3e7cf099652234855a5b8d26"
+        },
+        {
+          "name": "PROP_S1_006_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_006_wy.parquet",
+          "md5": "fbabbbee9100bc877752172d567a6189"
+        },
+        {
+          "name": "blocks_007",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_007_blocks.parquet",
+          "md5": "aa2e751a3af74e2cac7bab0e7c7081e7"
+        },
+        {
+          "name": "PROP_S1_007_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_007_exit.parquet",
+          "md5": "9811a0d27406a9f4238463ae1a618102"
+        },
+        {
+          "name": "PROP_S1_007_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_007_cens.parquet",
+          "md5": "4e31e5691dca8ffb0a4908a5698fc290"
+        },
+        {
+          "name": "PROP_S1_007_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_007_wy.parquet",
+          "md5": "21bddc1cb497c6780314cc0b1ef13e37"
+        },
+        {
+          "name": "blocks_008",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_008_blocks.parquet",
+          "md5": "f62f3e344c1f3f0228d46b809665e009"
+        },
+        {
+          "name": "PROP_S1_008_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_008_exit.parquet",
+          "md5": "612a0b9260a5c720c4e59702474f3692"
+        },
+        {
+          "name": "PROP_S1_008_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_008_cens.parquet",
+          "md5": "d4bc7c1f788866a73d445b180143ab8e"
+        },
+        {
+          "name": "PROP_S1_008_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_008_wy.parquet",
+          "md5": "95ed9e80dc708263edd10a2ec369f495"
+        },
+        {
+          "name": "blocks_009",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_009_blocks.parquet",
+          "md5": "7896d082008ecaf30ca182ef8ec58caf"
+        },
+        {
+          "name": "PROP_S1_009_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_009_exit.parquet",
+          "md5": "8c71ef805faddd942c9eb8f88783cd4a"
+        },
+        {
+          "name": "PROP_S1_009_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_009_cens.parquet",
+          "md5": "f23e72cbd29ed7c295b270116dd4d4b5"
+        },
+        {
+          "name": "PROP_S1_009_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_009_wy.parquet",
+          "md5": "fe479ba645d904f6d3cc68b1dd34effe"
+        },
+        {
+          "name": "blocks_010",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_010_blocks.parquet",
+          "md5": "f1cbd2188db82993207846d47a811586"
+        },
+        {
+          "name": "PROP_S1_010_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_010_exit.parquet",
+          "md5": "471390bbcdafb5561333656fae390c1f"
+        },
+        {
+          "name": "PROP_S1_010_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_010_cens.parquet",
+          "md5": "9a8d71db025d6d5ae736ae73da67e77d"
+        },
+        {
+          "name": "PROP_S1_010_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_010_wy.parquet",
+          "md5": "d216b7bc2ead49734794beccc9a97d26"
+        },
+        {
+          "name": "blocks_011",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_011_blocks.parquet",
+          "md5": "fdf90091d59b7fe1bb4c951bb23a0995"
+        },
+        {
+          "name": "PROP_S1_011_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_011_exit.parquet",
+          "md5": "b07ffc97c09a85db7f7aa5193514c2b3"
+        },
+        {
+          "name": "PROP_S1_011_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_011_cens.parquet",
+          "md5": "0716c55615b7db5408c0bc9968fd7644"
+        },
+        {
+          "name": "PROP_S1_011_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_011_wy.parquet",
+          "md5": "2bf5c8061fc29608719598ced80e1d78"
+        },
+        {
+          "name": "blocks_012",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_012_blocks.parquet",
+          "md5": "5486b38f3156b7e7a5ab1d076b35ac0f"
+        },
+        {
+          "name": "PROP_S1_012_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_012_exit.parquet",
+          "md5": "f3a555a4d093bb9f335adb5c7ff68eef"
+        },
+        {
+          "name": "PROP_S1_012_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_012_cens.parquet",
+          "md5": "fbd310a48e3d5ca33140735c8c5792c3"
+        },
+        {
+          "name": "PROP_S1_012_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_012_wy.parquet",
+          "md5": "e586361d9a52ed5784ecc1f14a5f8ac1"
+        },
+        {
+          "name": "blocks_013",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_013_blocks.parquet",
+          "md5": "a3d5d873aa3c47499c3fac06ae7da71b"
+        },
+        {
+          "name": "PROP_S1_013_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_013_exit.parquet",
+          "md5": "2d5c22ee7e6e04d2944fefad079282c6"
+        },
+        {
+          "name": "PROP_S1_013_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_013_cens.parquet",
+          "md5": "cfec1e810ea99e5ff1794a5e37f523b6"
+        },
+        {
+          "name": "PROP_S1_013_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_013_wy.parquet",
+          "md5": "c613e9d43e962b7b33fa5f384a348f44"
+        },
+        {
+          "name": "blocks_014",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_014_blocks.parquet",
+          "md5": "300647551a7ee20d552ddf446050d78c"
+        },
+        {
+          "name": "PROP_S1_014_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_014_exit.parquet",
+          "md5": "9470e7099987f159c48dba554812eee3"
+        },
+        {
+          "name": "PROP_S1_014_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_014_cens.parquet",
+          "md5": "c720a549618add9ac9cbabea101a5174"
+        },
+        {
+          "name": "PROP_S1_014_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_014_wy.parquet",
+          "md5": "58fb0fabb64388ab04a8f2912773ca41"
+        },
+        {
+          "name": "blocks_015",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_015_blocks.parquet",
+          "md5": "bea56f91414026532112b6103393fde8"
+        },
+        {
+          "name": "PROP_S1_015_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_015_exit.parquet",
+          "md5": "894166182c2e5ffbed3a9c7afa535b6d"
+        },
+        {
+          "name": "PROP_S1_015_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_015_cens.parquet",
+          "md5": "6d3e85a806359de16e942f490539c294"
+        },
+        {
+          "name": "PROP_S1_015_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_015_wy.parquet",
+          "md5": "27c6c5c56ade284927983e20196ad1d1"
+        },
+        {
+          "name": "blocks_016",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_016_blocks.parquet",
+          "md5": "2b57987f8dc126970d6769b5407ba305"
+        },
+        {
+          "name": "PROP_S1_016_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_016_exit.parquet",
+          "md5": "091598aca49621dfbdf419cf8a67d8d2"
+        },
+        {
+          "name": "PROP_S1_016_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_016_cens.parquet",
+          "md5": "2a3fda8419c5b6631d662e649a516b4f"
+        },
+        {
+          "name": "PROP_S1_016_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_016_wy.parquet",
+          "md5": "9d1b3391a9779994927caef01f918d3e"
+        },
+        {
+          "name": "blocks_017",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_017_blocks.parquet",
+          "md5": "633c1fda1ce091eb1bb53eb4d6b4758f"
+        },
+        {
+          "name": "PROP_S1_017_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_017_exit.parquet",
+          "md5": "d6ecbe1cb08f6fd048ac9fa053c65952"
+        },
+        {
+          "name": "PROP_S1_017_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_017_cens.parquet",
+          "md5": "a5ee74222af26f99537cf3aad05652f2"
+        },
+        {
+          "name": "PROP_S1_017_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_017_wy.parquet",
+          "md5": "90ca925b6b5fe987a36146b26690965f"
+        },
+        {
+          "name": "blocks_018",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_018_blocks.parquet",
+          "md5": "956cbd9777537992f198a5e90f4b60cf"
+        },
+        {
+          "name": "PROP_S1_018_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_018_exit.parquet",
+          "md5": "62b696d1ba51e0ae60b21fe5ad92f196"
+        },
+        {
+          "name": "PROP_S1_018_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_018_cens.parquet",
+          "md5": "07138998981004b811b801668d92ae3b"
+        },
+        {
+          "name": "PROP_S1_018_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_018_wy.parquet",
+          "md5": "0dd0c1d3d5e3b61678b5b5139f6bce86"
+        },
+        {
+          "name": "blocks_019",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_019_blocks.parquet",
+          "md5": "616a3a7e76fe38e1624aaea5a1170cc4"
+        },
+        {
+          "name": "PROP_S1_019_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_019_exit.parquet",
+          "md5": "c4c7b8f19aff474137339d78367531a0"
+        },
+        {
+          "name": "PROP_S1_019_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_019_cens.parquet",
+          "md5": "98bce676c101c2a4017d4f06b800958d"
+        },
+        {
+          "name": "PROP_S1_019_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_019_wy.parquet",
+          "md5": "3faa8c14d63ca625ed2b4dbf2d70eddb"
+        },
+        {
+          "name": "blocks_020",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_020_blocks.parquet",
+          "md5": "58936d41038cee6944130116c198ccf4"
+        },
+        {
+          "name": "PROP_S1_020_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_020_exit.parquet",
+          "md5": "a75f6680b473561af075b127b6616da9"
+        },
+        {
+          "name": "PROP_S1_020_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_020_cens.parquet",
+          "md5": "733650d3bd3f862b75b7f05e1b38f0b1"
+        },
+        {
+          "name": "PROP_S1_020_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_020_wy.parquet",
+          "md5": "ef7936c9b6bd6748100ba13f447362ea"
+        },
+        {
+          "name": "blocks_021",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_021_blocks.parquet",
+          "md5": "97eeec5b73a7846c0b110de7767198c5"
+        },
+        {
+          "name": "PROP_S1_021_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_021_exit.parquet",
+          "md5": "4e8e8d44d193067defe995997d66afb6"
+        },
+        {
+          "name": "PROP_S1_021_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_021_cens.parquet",
+          "md5": "5a8143fef405ec1a0963b97ed388246a"
+        },
+        {
+          "name": "PROP_S1_021_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_021_wy.parquet",
+          "md5": "8275557f9bb90e246aaffa694bc0c3f6"
+        },
+        {
+          "name": "blocks_022",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_022_blocks.parquet",
+          "md5": "390a89b21570b983662ad8dd12648483"
+        },
+        {
+          "name": "PROP_S1_022_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_022_exit.parquet",
+          "md5": "b0335e3f80b860d532f224edc897f5f8"
+        },
+        {
+          "name": "PROP_S1_022_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_022_cens.parquet",
+          "md5": "6e61fedadb5189976729051147809350"
+        },
+        {
+          "name": "PROP_S1_022_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_022_wy.parquet",
+          "md5": "3a2d5ac253a7be35ecb294be0051e718"
+        },
+        {
+          "name": "blocks_023",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_023_blocks.parquet",
+          "md5": "c48040d9a9da076696b76d6ad363cd0e"
+        },
+        {
+          "name": "PROP_S1_023_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_023_exit.parquet",
+          "md5": "59bca84c36bc5d6a785b03ce835396bf"
+        },
+        {
+          "name": "PROP_S1_023_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_023_cens.parquet",
+          "md5": "f564f437a9c6bd2fae85c471b1d48bbf"
+        },
+        {
+          "name": "PROP_S1_023_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_023_wy.parquet",
+          "md5": "e8530372ff246c454f14d14dbcf3b0cb"
+        },
+        {
+          "name": "blocks_024",
+          "path": "${STABLECOIN_SCRATCH_ROOT}/transaction_fifo_20261123/duck/chunk_024_blocks.parquet",
+          "md5": "67c0e7f5ca6a4721283fbfcf341f981c"
+        },
+        {
+          "name": "PROP_S1_024_exit",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_024_exit.parquet",
+          "md5": "dde616376fb45a0a11a3cb5b0a95ea39"
+        },
+        {
+          "name": "PROP_S1_024_cens",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_024_cens.parquet",
+          "md5": "16d5bbb09c85bfe032e89478c20f3cd9"
+        },
+        {
+          "name": "PROP_S1_024_wy",
+          "path": "${STABLECOIN_DATA_ROOT}/reviewer_20261106/t03/corrected/prop/PROP_S1/chunk_024_wy.parquet",
+          "md5": "4b4debfdcf20d938848850f46557cdf6"
+        }
+      ]
+    }
+  ],
+  "additional_required_artifacts": [
+    "transaction_fifo_20261123/baseline/reference/aft_all_coefficients.csv",
+    "transaction_fifo_20261123/baseline/reference/aft_fit_diagnostics.csv",
+    "transaction_fifo_20261123/baseline/reference/comparison_by_role.csv",
+    "transaction_fifo_20261123/baseline/reference/comparison_pooled.csv",
+    "holding_zero_overnight_20261123/original_deletion_boot.csv"
+  ],
+  "warning": "Recorded MD5s bind the executed historical artifacts. New serialization, changed embedded paths or newly rebuilt inputs need independent equivalence validation; do not substitute hashes merely to bypass these gates."
+}

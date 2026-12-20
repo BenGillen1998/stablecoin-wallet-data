@@ -1,0 +1,26 @@
+#!/usr/bin/env Rscript
+# Release portability: locate the lane path helper; no statistical settings change.
+.sc_here <- local({z <- grep("^--file=", commandArgs(FALSE), value=TRUE); if(length(z)) dirname(normalizePath(sub("^--file=", "", z[1]), winslash="/")) else getwd()})
+while(!file.exists(file.path(.sc_here,"paths.R")) && dirname(.sc_here)!=.sc_here) .sc_here <- dirname(.sc_here)
+source(file.path(.sc_here,"paths.R"))
+suppressMessages({library(DBI);library(duckdb)})
+args <- commandArgs(TRUE)
+stopifnot(length(args)==1)
+out <- args[1]
+if(dir.exists(out)&&length(list.files(out)))stop('Nonempty diagnostic output')
+dir.create(out,recursive=TRUE,showWarnings=FALSE)
+base <- sc_path('data','')
+fresh <- file.path(base,'transaction_fifo_20261123/supplemental/bins/wallet_binned.parquet')
+prior <- file.path(base,'reviewer_20261106/t03/corrected/agg/OLDER_TX/agg_binned.parquet')
+con <- dbConnect(duckdb());dbExecute(con,'SET threads=1');dbExecute(con,"SET memory_limit='6GB'")
+dbExecute(con,sprintf("CREATE VIEW f AS SELECT role,symbol,week,status,ybin,fsum(dollars) AS dollars,sum(n) AS n FROM read_parquet('%s') GROUP BY ALL",fresh))
+dbExecute(con,sprintf("CREATE VIEW o AS SELECT * FROM read_parquet('%s')",prior))
+dbExecute(con,"CREATE VIEW delta AS SELECT COALESCE(f.role,o.role) AS role,COALESCE(f.symbol,o.symbol) AS symbol,COALESCE(f.week,o.week) AS week,COALESCE(f.status,o.status) AS status,COALESCE(f.ybin,o.ybin) AS ybin,f.n AS new_n,o.n AS old_n,f.dollars AS new_dollars,o.dollars AS old_dollars FROM f FULL OUTER JOIN o USING(role,symbol,week,status,ybin)")
+wr<-function(sql,name){d<-dbGetQuery(con,sql);write.csv(d,file.path(out,paste0(name,'.csv')),row.names=FALSE);print(d);d}
+s<-wr("SELECT count(*) AS joined_keys,count(*) FILTER(WHERE old_n IS NULL) AS only_new_keys,count(*) FILTER(WHERE new_n IS NULL) AS only_old_keys,count(*) FILTER(WHERE new_n!=old_n) AS different_count_keys,sum(COALESCE(new_n,0)) AS new_n,sum(COALESCE(old_n,0)) AS old_n,sum(COALESCE(new_dollars,0)) AS new_dollars,sum(COALESCE(old_dollars,0)) AS old_dollars,sum(abs(COALESCE(new_dollars,0)-COALESCE(old_dollars,0))) AS absolute_dollar_difference,max(abs(COALESCE(new_dollars,0)-COALESCE(old_dollars,0))) AS largest_dollar_difference,sum(COALESCE(new_dollars,0)) FILTER(WHERE old_n IS NULL) AS dollars_only_new,sum(COALESCE(old_dollars,0)) FILTER(WHERE new_n IS NULL) AS dollars_only_old FROM delta",'summary')
+wr("SELECT role,symbol,status,count(*) AS keys,sum(COALESCE(new_n,0)) AS new_n,sum(COALESCE(old_n,0)) AS old_n,sum(COALESCE(new_dollars,0)) AS new_dollars,sum(COALESCE(old_dollars,0)) AS old_dollars,sum(abs(COALESCE(new_dollars,0)-COALESCE(old_dollars,0))) AS absolute_dollar_difference FROM delta GROUP BY ALL ORDER BY absolute_dollar_difference DESC LIMIT 30",'by_group')
+wr("SELECT * FROM delta WHERE new_n IS NULL OR old_n IS NULL OR new_n!=old_n ORDER BY abs(COALESCE(new_dollars,0)-COALESCE(old_dollars,0)) DESC LIMIT 100",'largest_mismatches')
+wr("SELECT * FROM delta ORDER BY abs(COALESCE(new_dollars,0)-COALESCE(old_dollars,0)) DESC LIMIT 100",'largest_amount_changes')
+write.csv(data.frame(file=c(fresh,prior),md5=unname(tools::md5sum(c(fresh,prior)))),file.path(out,'inputs.csv'),row.names=FALSE)
+writeLines(capture.output(sessionInfo()),file.path(out,'sessionInfo.txt'));dbDisconnect(con,shutdown=TRUE)
+cat('DIAGNOSTIC COMPLETE; no data or accepted results modified\n')

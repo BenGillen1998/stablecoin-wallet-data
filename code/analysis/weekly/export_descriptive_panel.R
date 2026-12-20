@@ -1,0 +1,7 @@
+a<-commandArgs(TRUE);stopifnot(length(a)==2L)
+source(file.path(dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value=TRUE)[1]))), "prepare_inputs.R"))
+stopifnot(unname(tools::md5sum(a[1]))=='236ea13b4c61f2e79a12fbdc7f5b6a11')
+h<-raw_panel(readRDS(a[1]))
+cols<-c('base','week','role','wallet_episode','H_E','H_S','A_E','A_S','M_E','M_S','M_S_raw','Z','B','C')
+write.csv(h[,cols],a[2],row.names=FALSE)
+cat('EXPORTED',nrow(h),'unaltered-row-order raw-response observations\n')

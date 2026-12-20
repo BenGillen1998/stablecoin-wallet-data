@@ -1,0 +1,158 @@
+{
+  "manuscript": "tex/main_analogue.tex",
+  "snapshot_date": "2026-12-10",
+  "figures": [
+    {
+      "label": "fig:study_design",
+      "number": "1",
+      "output": "fig_uses_and_ledger.pdf",
+      "source": "figures/src/draw_figure1_uses_and_ledger.py",
+      "inputs": [],
+      "command": "python figures/render.py --figures 1 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:weekly_panel",
+      "number": "2",
+      "output": "fig_weekly_panel.pdf",
+      "source": "figures/src/draw_weekly_panel.py",
+      "inputs": [
+        "near_offsetting_by_gross_flow",
+        "imbalance_histogram",
+        "duration_histogram_log10",
+        "same_block_share_by_arrival_month"
+      ],
+      "command": "python figures/render.py --figures 2 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:weekly_patterns",
+      "number": "3",
+      "output": "fig_weekly_patterns.pdf",
+      "source": "figures/src/draw_weekly_patterns.py",
+      "inputs": [
+        "imbalance_bins",
+        "weekly-imbalance-by-flow-rank"
+      ],
+      "command": "python figures/render.py --figures 3 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:category_dollars",
+      "number": "4",
+      "output": "fig_category_dollars.pdf",
+      "source": "figures/src/draw_category_dollars.py",
+      "inputs": [
+        "category-counts",
+        "composition-role-timing"
+      ],
+      "command": "python figures/render.py --figures 4 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:longitudinal_patterns",
+      "number": "5",
+      "output": "fig_longitudinal_patterns.pdf",
+      "source": "figures/src/draw_longitudinal_patterns_four_panel.py",
+      "inputs": [
+        "weekly-observed"
+      ],
+      "command": "python figures/render.py --figures 5 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:holding_example",
+      "number": "6",
+      "output": "fig_holding_example.pdf",
+      "source": "figures/src/draw_holding_example.py",
+      "inputs": [],
+      "command": "python figures/render.py --figures 6 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:departure_timing",
+      "number": "7",
+      "output": "fig_departure_timing.pdf",
+      "source": "figures/src/draw_departure_timing.py",
+      "inputs": [
+        "role-timing"
+      ],
+      "command": "python figures/render.py --figures 7 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "fig:event_imbalance_changes",
+      "number": "8",
+      "output": "fig_event_flow_ratio_imbalance_changes.pdf",
+      "source": "figures/src/draw_event_imbalance_changes.py",
+      "inputs": [
+        "event-means",
+        "event-flows"
+      ],
+      "command": "python figures/render.py --figures 8 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    }
+  ],
+  "tables": [
+    {
+      "label": "tab:sample_summary",
+      "number": "1",
+      "source": "figures/tables.py",
+      "inputs": [
+        "raw-panel"
+      ],
+      "command": "python figures/tables.py --tables 1 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:holding_summary",
+      "number": "2",
+      "source": "figures/tables.py",
+      "inputs": [
+        "wallet-holding-summary",
+        "holding-months"
+      ],
+      "command": "python figures/tables.py --tables 2 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:category_profiles",
+      "number": "3",
+      "source": "figures/tables.py",
+      "inputs": [
+        "pairwise-comparisons"
+      ],
+      "command": "python figures/tables.py --tables 3 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:weekly_robustness",
+      "number": "B1",
+      "source": "figures/tables.py",
+      "inputs": [
+        "weekly-robustness"
+      ],
+      "command": "python figures/tables.py --tables B1 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:holding_robustness",
+      "number": "B2",
+      "source": "figures/tables.py",
+      "inputs": [
+        "holding-positive",
+        "holding-immediate",
+        "holding-link-probabilities"
+      ],
+      "command": "python figures/tables.py --tables B2 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:weekly_validation",
+      "number": "B3",
+      "source": "figures/tables.py",
+      "inputs": [
+        "raw-panel",
+        "weekly-calibration",
+        "weekly-cv"
+      ],
+      "command": "python figures/tables.py --tables B3 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    },
+    {
+      "label": "tab:token_contracts",
+      "number": "C1",
+      "source": "figures/tables.py",
+      "inputs": [
+        "token-config"
+      ],
+      "command": "python figures/tables.py --tables C1 --inputs INPUTS_JSON --output OUTPUT_DIR"
+    }
+  ]
+}

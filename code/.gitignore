@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.dll
+validation/
+outputs/

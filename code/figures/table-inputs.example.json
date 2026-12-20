@@ -1,0 +1,13 @@
+{
+  "raw-panel": "weekly/inputs/descriptive_raw_panel.csv",
+  "wallet-holding-summary": "holding/curves/wallet_holding_summary.csv",
+  "holding-months": "holding/curves/same_block_share_by_arrival_month.csv",
+  "pairwise-comparisons": "category-comparisons/pairwise_comparisons.csv",
+  "weekly-robustness": "weekly/readiness/table3_raw.csv",
+  "holding-positive": "holding/table4_positive_duration.csv",
+  "holding-immediate": "holding/accounting_v3/zero_robustness_points.csv",
+  "holding-link-probabilities": "holding/link_sensitivity/OLDER_TX/results/standardized_probabilities.csv",
+  "weekly-calibration": "weekly/family/conditional_calibration.csv",
+  "weekly-cv": "weekly/cv_extended_merged_v2/scores.csv",
+  "token-config": "configuration/token_scale_conventions.csv"
+}

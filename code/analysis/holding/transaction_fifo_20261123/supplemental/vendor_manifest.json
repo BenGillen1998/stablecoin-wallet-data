@@ -1,0 +1,86 @@
+[
+  {
+    "file": "vendor/aft_lib.R",
+    "source": "corrected_update_20261107\\p5_stability\\holding\\aft_lib.R",
+    "md5": "38538a878629f0f190805b950da0d2c0",
+    "sha256": "d183fb105fb3b287758bb73bad10d7df209c8dd2d13fd4331b21f40b787d6cbf"
+  },
+  {
+    "file": "vendor/holding_lib.R",
+    "source": "Public adaptation of holding_lib.R. Rank recipients using full-sample inflow.",
+    "md5": "b39d12b0d324bb1876d0e4e8d2b8980a",
+    "sha256": "ba6e2d1e98d0c22a73f320fa74af1dc4c1f48f7a8470a93014e22a935ea1632c"
+  },
+  {
+    "file": "vendor/repair_lib.R",
+    "source": "corrected_update_20261107\\p5_stability\\holding\\repair_lib.R",
+    "md5": "b1c96cb6d769c2156f169be919c46907",
+    "sha256": "088a69f53446942e9ca83ef39f3e5b7a1470a0833a4254fbc7a60123b5cada62"
+  },
+  {
+    "file": "vendor/cu_holding_lib.R",
+    "source": "corrected_update_20261107\\p5_stability\\holding\\cu_holding_lib.R",
+    "md5": "807b78a60696f34f467f99e871e1daac",
+    "sha256": "c1b0b2bf9f44da8597ce5fbc9573d811084a7605e885695d33ca0723ca4dc10a"
+  },
+  {
+    "file": "vendor/t03_engine_lib.R",
+    "source": "reviewer_tasks_20261106\\t03_allocation\\corrected\\t03_engine_lib.R",
+    "md5": "d57667e334b52300453f0552e8f73986",
+    "sha256": "ad5360c063ec3d96f81b8355e8b6e4909a6123d1c5c9e4c24c316f2b19a96506"
+  },
+  {
+    "file": "vendor/t03_io_lib.R",
+    "source": "reviewer_tasks_20261106\\t03_allocation\\corrected\\t03_io_lib.R",
+    "md5": "2bec9d76dfa2311c4ff7c51a3e194edc",
+    "sha256": "dc130ea5efc23e28353fa00aed262582259d737a43e2be5eabfb7eaf1701cf0d"
+  },
+  {
+    "file": "vendor/t03_plan.R",
+    "source": "reviewer_tasks_20261106\\t03_allocation\\corrected\\t03_plan.R",
+    "md5": "0282ebfb439c09f246d6907b34659efe",
+    "sha256": "47a2730c19b4b6d0ce776220d2ee0a7707ac880f62da3e2b847108089e42a18d"
+  },
+  {
+    "file": "vendor/rt_lib.R",
+    "source": "reviewer_tasks_20261106\\t03_allocation\\corrected\\rt_lib.R",
+    "md5": "a1fce200c1ba68e9237fb43dae7c5e86",
+    "sha256": "435650a30d7e0dd41aeb48645a133928890f888316d393b898880313175d5319"
+  },
+  {
+    "file": "inference/stability_inference.py",
+    "source": "corrected_update_20261107\\p5_stability\\inference\\stability_inference.py",
+    "md5": "8a326ae82402bef97ee23a7533e06f97",
+    "sha256": "cc65a1793c53ea84e3e7f24f1f67c3e20adfaec57a2b7fa7fb757a4aff82d6f3"
+  },
+  {
+    "file": "inference/mc_diagnostic.py",
+    "source": "corrected_update_20261107\\p5_stability\\inference\\mc_diagnostic.py",
+    "md5": "046ae551c1fe5125a2376896baf7d78d",
+    "sha256": "7b6aff0ad28569ebeffcb07c43265ac169be5e121314336c7763fc76dbbae941"
+  },
+  {
+    "file": "inference/summarize_aft.py",
+    "source": "corrected_update_20261107\\p5_stability\\inference\\summarize_aft.py",
+    "md5": "3e2505814fa2780add702eecb9e46052",
+    "sha256": "54218462725945bbc8731f21222bfd8ea5b9b6acb0a0378bbad5f5ef31558fdb"
+  },
+  {
+    "file": "vendor/observed_shares.py",
+    "source": "corrected_update_20261107\\p5_stability\\observed\\observed_shares.py",
+    "md5": "e2675cc80e7d06dc3ea9168cdbd7d57a",
+    "sha256": "762790ff3a8101963b230b28f0d396837c55de3ed820fb5019207a3c10a82cce"
+  },
+  {
+    "file": "vendor/category_inference.py",
+    "source": "no_epsilon_rerun_20261123\\compare\\inference.py",
+    "md5": "ea5026235e97bb172599ec77b3ff600e",
+    "sha256": "5e9957e707ca6765a1417a8f616ea72597f6d33450a737c58ac6df76dee31262"
+  },
+  {
+    "file": "vendor/conjunction_protocol.json",
+    "source": "bridge_conjunction_20261123\\protocol.json",
+    "md5": "85e00151b5e4b5f5a739545c679dbc41",
+    "sha256": "9d0977be9c16b275704255d32d8d5b327d68858afc04b2e4dcad13ab913fc723"
+  }
+]

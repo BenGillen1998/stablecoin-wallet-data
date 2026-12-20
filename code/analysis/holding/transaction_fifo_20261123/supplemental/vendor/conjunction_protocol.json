@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-23",
+  "status": "Exploratory; protocol recorded before this calculation, after the constituent results and bridge reference were examined",
+  "purpose": "Evaluate the single conjunction claim that every non-bridge category differs from bridges on at least one specified dimension",
+  "categories": ["Centralized exchange", "Market maker", "DeFi/token contracts", "Other identified", "Unidentified"],
+  "reference": "Bridge",
+  "alpha": 0.05,
+  "primary": {
+    "name": "directional_circulation",
+    "metrics": ["balanced_probability", "same_block", "holding_time"],
+    "signs": [1, 1, -1],
+    "interpretation": "For every category: greater balanced probability, greater observed same-block departure share, or shorter conditional median positive duration than bridges",
+    "category_null": "Every signed population contrast is nonpositive",
+    "category_alternative": "At least one signed population contrast is positive",
+    "raw_p": "(1 + count(sign * (bootstrap_contrast - point_contrast) >= sign * point_contrast)) / (B + 1)",
+    "category_p": "min(1, 3 * min(raw_one_sided_p))",
+    "global_p": "max(category_p)"
+  },
+  "secondary": {
+    "name": "any_difference",
+    "metrics": ["total_flow", "balanced_probability", "same_block", "holding_time"],
+    "category_null": "All four population contrasts equal zero",
+    "category_alternative": "At least one population contrast differs from zero",
+    "raw_p": "(1 + count(abs(bootstrap_contrast - point_contrast) >= abs(point_contrast))) / (B + 1)",
+    "category_p": "min(1, 4 * min(raw_two_sided_p))",
+    "global_p": "max(category_p)"
+  },
+  "source": "Existing paired category point estimates and 500 complete-wallet bootstrap draws per outcome from reports/pairwise-category-comparisons-20261121/inputs",
+  "scales": "Category minus bridge; total flow and holding-time inputs are log ratios relative to the original model reference; balance and same-block inputs are probabilities",
+  "preserve": "All 500 draws per outcome, existing category point estimates, source ordering and within-outcome pairing",
+  "no_refits_or_new_draws": true,
+  "cross_outcome_pairing": "Not assumed; weekly and holding-time populations/draws differ. Bonferroni combination and intersection-union testing do not require cross-outcome or cross-category independence",
+  "one_sided_method": "Calculate signed bootstrap tails directly; do not halve two-sided p-values",
+  "monte_carlo": "Clopper-Pearson binomial intervals for conditional bootstrap tail probabilities, plus one transformed limits. Report marginal95% and simultaneous95% intervals over all35 tail counts using Bonferroni, then propagate through monotone min/max combination. Split250/250 as precision sensitivity only",
+  "validation": "Reproduce every saved raw two-sided bridge p-value and transformed point estimate; independently recount raw input tails",
+  "interpretation_limits": "Approximate centered bootstrap tests, not exact permutation inference. The primary result concerns at least one direction per category, not dominance in every dimension, exclusive monetary functions, absence of storage, or practically meaningful differences. No changes to existing Figure8 outcome-specific all-pairs inference",
+  "reporting_scope": "Primary and secondary conjunction claims are reported separately; no joint familywise claim over both analyses. Protocol is post hoc and inherits selected-sample, conditional-calendar, independent-wallet, model and accounting assumptions"
+}

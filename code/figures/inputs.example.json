@@ -1,0 +1,14 @@
+{
+  "near_offsetting_by_gross_flow": "figure_inputs/near_offsetting_by_gross_flow.csv",
+  "imbalance_histogram": "figure_inputs/imbalance_histogram.csv",
+  "duration_histogram_log10": "figure_inputs/duration_histogram_log10.csv",
+  "same_block_share_by_arrival_month": "figure_inputs/same_block_share_by_arrival_month.csv",
+  "weekly-imbalance-by-flow-rank": "figure_inputs/weekly-imbalance-by-flow-rank.csv",
+  "imbalance_bins": "figure_inputs/imbalance_bins.csv",
+  "category-counts": "figure_inputs/category-counts.csv",
+  "composition-role-timing": "figure_inputs/composition-role-timing.csv",
+  "weekly-observed": "figure_inputs/weekly-observed.csv",
+  "role-timing": "figure_inputs/role-timing.csv",
+  "event-means": "figure_inputs/event-means.csv",
+  "event-flows": "figure_inputs/event-flows.csv"
+}

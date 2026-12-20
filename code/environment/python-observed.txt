@@ -1,0 +1,7 @@
+# Versions observed for local package validation on 2026-12-10.
+# Not a complete transitive lock or a tested clean-environment restore.
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+matplotlib==3.9.2
+PyMuPDF==2.0

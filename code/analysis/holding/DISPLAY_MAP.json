@@ -1,0 +1,90 @@
+[
+  {
+    "display": "Table 2: observed holding times",
+    "sources": [
+      "transaction_fifo_20261123/supplemental/curves.R"
+    ],
+    "outputs": [
+      "wallet_holding_summary.csv",
+      "same_block_share_by_arrival_month.csv"
+    ],
+    "definition": "All recorded inflow; matched zero-duration, positive departures, 24h/7d and unmatched counts. Observed, not model probabilities."
+  },
+  {
+    "display": "Figure 2(b), holding-time histogram",
+    "sources": [
+      "transaction_fifo_20261123/supplemental/curves.R"
+    ],
+    "outputs": [
+      "duration_histogram_log10.csv",
+      "same_block_share_by_arrival_month.csv"
+    ]
+  },
+  {
+    "display": "Figure 6, reconstruction example",
+    "sources": [
+      "reviewer_tasks_20261106/t03_allocation/corrected/t03_engine_lib.R",
+      "transaction_fifo_20261123/audit/test_block_batch_equivalence.R"
+    ],
+    "definition": "Independent graphical example belongs to figures lane; audit demonstrates timestamp-level engine equivalence conditional on feasible ledger and same opening stock."
+  },
+  {
+    "display": "Figure 7, category departure timing",
+    "sources": [
+      "transaction_fifo_20261123/supplemental/curves.R"
+    ],
+    "outputs": [
+      "role-timing.csv"
+    ]
+  },
+  {
+    "display": "Table 3, fitted category comparisons",
+    "sources": [
+      "immediate_departure_20261123/model_v2/worker.R",
+      "transaction_fifo_20261123/supplemental/export_holding.R"
+    ],
+    "outputs": [
+      "all_pairwise.csv",
+      "standardized_probabilities.csv",
+      "holding_time.json",
+      "same_block_fitted.json"
+    ],
+    "definition": "Use OLDER_TX immediate models and positive-duration draws; separate 15-pair families. The integration/presentation lane combines these with weekly components.",
+    "downstream": "figures/assemble_category_results.py"
+  },
+  {
+    "display": "Table B.2, immediate-departure block",
+    "sources": [
+      "holding_zero_overnight_20261123/prepare_accounting_v3.R",
+      "immediate_departure_20261123/link_sensitivity/worker.R"
+    ],
+    "outputs": [
+      "zero_robustness_points.csv",
+      "standardized_probabilities.csv"
+    ],
+    "definition": "Five category-minus-bridge differences in percentage points; no unrun transaction-first LIFO/proportional inferred."
+  },
+  {
+    "display": "Table B.2, positive-duration block",
+    "sources": [
+      "transaction_fifo_20261123/supplemental/prepare.R",
+      "holding_zero_overnight_20261123/assemble_table4.py",
+      "reviewer_tasks_20261106/t03_allocation/corrected/t03_merge.R"
+    ],
+    "outputs": [
+      "table4_positive_duration.csv"
+    ],
+    "definition": "Point beta_g minus beta_Bridge. Three duration families, targeted deletions, complete accounting alternatives."
+  },
+  {
+    "display": "B.3, holding distribution/link and concentration checks",
+    "sources": [
+      "immediate_departure_20261123/link_sensitivity/worker.R",
+      "immediate_departure_20261123/link_sensitivity/cv_summary.py",
+      "transaction_fifo_20261123/supplemental/worker.R",
+      "transaction_fifo_20261123/supplemental/inference/summarize_aft.py",
+      "holding_zero_overnight_20261123/exclusions.R"
+    ],
+    "definition": "Preserve each existing pointwise/simultaneous family and reference; no equivalence claims for every bridge category."
+  }
+]
