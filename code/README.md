@@ -15,7 +15,7 @@ python verify.py
 python code/tables_from_deposit.py --output build/tables
 ```
 
-[verify.py](../verify.py) checks file hashes, the weekly and holding-time summaries, and inference from stored bootstrap draws. [tables_from_deposit.py](tables_from_deposit.py) writes six CSVs.
+[verify.py](../verify.py) checks the weekly and holding-time summaries and inference from stored bootstrap draws. [tables_from_deposit.py](tables_from_deposit.py) writes six CSVs.
 
 | Table | Calculation |
 | --- | --- |
@@ -81,9 +81,8 @@ The first command checks the source manifest. The second tests syntax and select
 
 ## Updating the repository
 
-After reviewing and staging changes in Git, run `python code/tools/update_checksums.py`.
-It updates `code/MANIFEST.csv` and `SHA256SUMS`. Review and stage both files,
-then rerun `python verify.py` and `python code/tools/verify_package.py`.
-This step is for maintainers. Readers can check the distributed hashes as downloaded.
+After reviewing and staging changes under `code/`, run `python code/tools/update_checksums.py`.
+Review and stage the updated `code/MANIFEST.csv`, then run `python code/tools/verify_package.py`
+to check the source files. Run `python verify.py` to check the reported results.
 
 The [MIT license](LICENSE) applies to the software and associated documentation. Data from external providers remain subject to their own terms.

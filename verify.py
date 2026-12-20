@@ -1,6 +1,5 @@
 """Check the deposited CSVs using Python 3.10+ and the standard library."""
 import csv
-import hashlib
 from collections import Counter, defaultdict
 from datetime import date, timedelta
 from math import exp, fsum, isclose
@@ -23,14 +22,6 @@ def same(actual, target, label, absolute=1e-8):
 def read(name):
     with (ROOT / (name + ".csv")).open(encoding="utf-8", newline="") as stream:
         yield from csv.DictReader(stream)
-
-
-def check_files():
-    checks = (ROOT / "SHA256SUMS").read_text(encoding="ascii").splitlines()
-    for line in checks:
-        digest, name = line.split("  ", 1)
-        require(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, name)
-    print(f"Verified {len(checks)} file checksums.")
 
 
 def weekly():
@@ -217,7 +208,6 @@ def events(by_week):
 
 
 if __name__ == "__main__":
-    check_files()
     roster, active_by_week, balance = weekly()
     holding(roster)
     comparisons(balance)

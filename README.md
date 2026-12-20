@@ -42,7 +42,7 @@ After extracting the archive, run the following in its top-level directory with 
 python verify.py
 ```
 
-The script checks file integrity, reconstructs the weekly and holding-time summaries, and recomputes category and event intervals from the released statistics. It checks the baseline rows of both sensitivity tables. The other sensitivity rows report estimates from separate runs.
+The script reconstructs the weekly and holding-time summaries and recomputes category and event intervals from the released statistics. It checks the baseline rows of both sensitivity tables. The other sensitivity rows report estimates from separate runs.
 
 For example, the following query computes the observed balanced share in DuckDB.
 
