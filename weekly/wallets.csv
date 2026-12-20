@@ -1,0 +1,1001 @@
+wallet_id,category
+W0001,DeFi/token contracts
+W0002,Other identified
+W0003,Unidentified
+W0004,Unidentified
+W0005,Unidentified
+W0006,Other identified
+W0007,Unidentified
+W0008,Centralized exchange
+W0009,Unidentified
+W0010,Unidentified
+W0011,Unidentified
+W0012,Unidentified
+W0013,Unidentified
+W0014,Market maker
+W0015,Unidentified
+W0016,Unidentified
+W0017,Centralized exchange
+W0018,Centralized exchange
+W0019,DeFi/token contracts
+W0020,Centralized exchange
+W0021,Other identified
+W0022,DeFi/token contracts
+W0023,Other identified
+W0024,Bridge
+W0025,DeFi/token contracts
+W0026,Centralized exchange
+W0027,Unidentified
+W0028,Centralized exchange
+W0029,Other identified
+W0030,Unidentified
+W0031,Centralized exchange
+W0032,Centralized exchange
+W0033,Unidentified
+W0034,Unidentified
+W0035,Unidentified
+W0036,Other identified
+W0037,Unidentified
+W0038,Unidentified
+W0039,Unidentified
+W0040,Bridge
+W0041,Other identified
+W0042,Unidentified
+W0043,Unidentified
+W0044,Unidentified
+W0045,Centralized exchange
+W0046,Other identified
+W0047,Unidentified
+W0048,Other identified
+W0049,Centralized exchange
+W0050,Unidentified
+W0051,Bridge
+W0052,Unidentified
+W0053,Unidentified
+W0054,Unidentified
+W0055,DeFi/token contracts
+W0056,Bridge
+W0057,Unidentified
+W0058,Unidentified
+W0059,Unidentified
+W0060,Unidentified
+W0061,Unidentified
+W0062,Unidentified
+W0063,Centralized exchange
+W0064,DeFi/token contracts
+W0065,DeFi/token contracts
+W0066,Unidentified
+W0067,Unidentified
+W0068,Unidentified
+W0069,Other identified
+W0070,Other identified
+W0071,Unidentified
+W0072,Centralized exchange
+W0073,Unidentified
+W0074,Unidentified
+W0075,Other identified
+W0076,DeFi/token contracts
+W0077,Other identified
+W0078,Unidentified
+W0079,Centralized exchange
+W0080,Unidentified
+W0081,Unidentified
+W0082,Unidentified
+W0083,Other identified
+W0084,Unidentified
+W0085,DeFi/token contracts
+W0086,Other identified
+W0087,DeFi/token contracts
+W0088,Other identified
+W0089,Unidentified
+W0090,DeFi/token contracts
+W0091,Other identified
+W0092,Other identified
+W0093,Unidentified
+W0094,Unidentified
+W0095,Other identified
+W0096,Unidentified
+W0097,Unidentified
+W0098,Bridge
+W0099,Unidentified
+W0100,Unidentified
+W0101,Unidentified
+W0102,Bridge
+W0103,Centralized exchange
+W0104,Centralized exchange
+W0105,Unidentified
+W0106,Market maker
+W0107,Unidentified
+W0108,Unidentified
+W0109,Unidentified
+W0110,Unidentified
+W0111,Unidentified
+W0112,Unidentified
+W0113,Unidentified
+W0114,Unidentified
+W0115,Unidentified
+W0116,Centralized exchange
+W0117,Centralized exchange
+W0118,Unidentified
+W0119,Unidentified
+W0120,Unidentified
+W0121,Other identified
+W0122,Unidentified
+W0123,Unidentified
+W0124,Unidentified
+W0125,Market maker
+W0126,Unidentified
+W0127,Unidentified
+W0128,Unidentified
+W0129,Market maker
+W0130,Unidentified
+W0131,Centralized exchange
+W0132,Market maker
+W0133,Unidentified
+W0134,Unidentified
+W0135,Unidentified
+W0136,Unidentified
+W0137,Centralized exchange
+W0138,Unidentified
+W0139,Unidentified
+W0140,Unidentified
+W0141,Other identified
+W0142,Unidentified
+W0143,DeFi/token contracts
+W0144,Bridge
+W0145,Centralized exchange
+W0146,DeFi/token contracts
+W0147,Centralized exchange
+W0148,Centralized exchange
+W0149,Unidentified
+W0150,Centralized exchange
+W0151,Other identified
+W0152,Unidentified
+W0153,Other identified
+W0154,Other identified
+W0155,Unidentified
+W0156,Unidentified
+W0157,DeFi/token contracts
+W0158,Unidentified
+W0159,Unidentified
+W0160,Unidentified
+W0161,Centralized exchange
+W0162,Centralized exchange
+W0163,Unidentified
+W0164,Market maker
+W0165,Centralized exchange
+W0166,Bridge
+W0167,Unidentified
+W0168,Centralized exchange
+W0169,Centralized exchange
+W0170,Unidentified
+W0171,Centralized exchange
+W0172,Unidentified
+W0173,DeFi/token contracts
+W0174,Unidentified
+W0175,Unidentified
+W0176,Unidentified
+W0177,Unidentified
+W0178,Unidentified
+W0179,Bridge
+W0180,Centralized exchange
+W0181,Unidentified
+W0182,Unidentified
+W0183,Unidentified
+W0184,Unidentified
+W0185,Bridge
+W0186,Unidentified
+W0187,Other identified
+W0188,Centralized exchange
+W0189,Unidentified
+W0190,Other identified
+W0191,DeFi/token contracts
+W0192,Bridge
+W0193,Market maker
+W0194,Unidentified
+W0195,Bridge
+W0196,Unidentified
+W0197,Unidentified
+W0198,DeFi/token contracts
+W0199,Unidentified
+W0200,Unidentified
+W0201,Unidentified
+W0202,Unidentified
+W0203,Unidentified
+W0204,Unidentified
+W0205,Other identified
+W0206,Other identified
+W0207,Unidentified
+W0208,Unidentified
+W0209,Unidentified
+W0210,Unidentified
+W0211,DeFi/token contracts
+W0212,Unidentified
+W0213,Centralized exchange
+W0214,Unidentified
+W0215,Centralized exchange
+W0216,Centralized exchange
+W0217,Unidentified
+W0218,Centralized exchange
+W0219,Market maker
+W0220,Other identified
+W0221,Market maker
+W0222,Centralized exchange
+W0223,Other identified
+W0224,DeFi/token contracts
+W0225,Unidentified
+W0226,Other identified
+W0227,Market maker
+W0228,Bridge
+W0229,Unidentified
+W0230,Unidentified
+W0231,Centralized exchange
+W0232,Unidentified
+W0233,Centralized exchange
+W0234,Unidentified
+W0235,Unidentified
+W0236,DeFi/token contracts
+W0237,Unidentified
+W0238,Centralized exchange
+W0239,Market maker
+W0240,Unidentified
+W0241,Unidentified
+W0242,Centralized exchange
+W0243,DeFi/token contracts
+W0244,Unidentified
+W0245,Unidentified
+W0246,DeFi/token contracts
+W0247,Unidentified
+W0248,Other identified
+W0249,Unidentified
+W0250,Centralized exchange
+W0251,Other identified
+W0252,Other identified
+W0253,Unidentified
+W0254,Unidentified
+W0255,Unidentified
+W0256,Other identified
+W0257,DeFi/token contracts
+W0258,Bridge
+W0259,Unidentified
+W0260,Unidentified
+W0261,Bridge
+W0262,Unidentified
+W0263,Centralized exchange
+W0264,Unidentified
+W0265,DeFi/token contracts
+W0266,Unidentified
+W0267,Unidentified
+W0268,Unidentified
+W0269,Unidentified
+W0270,Unidentified
+W0271,Unidentified
+W0272,Unidentified
+W0273,Unidentified
+W0274,Unidentified
+W0275,DeFi/token contracts
+W0276,Other identified
+W0277,Unidentified
+W0278,DeFi/token contracts
+W0279,Unidentified
+W0280,Unidentified
+W0281,Unidentified
+W0282,Other identified
+W0283,Unidentified
+W0284,Unidentified
+W0285,Unidentified
+W0286,Unidentified
+W0287,Market maker
+W0288,Bridge
+W0289,DeFi/token contracts
+W0290,Unidentified
+W0291,Other identified
+W0292,Unidentified
+W0293,Other identified
+W0294,Unidentified
+W0295,Bridge
+W0296,Centralized exchange
+W0297,Unidentified
+W0298,Centralized exchange
+W0299,DeFi/token contracts
+W0300,Unidentified
+W0301,Unidentified
+W0302,Unidentified
+W0303,Market maker
+W0304,DeFi/token contracts
+W0305,DeFi/token contracts
+W0306,Unidentified
+W0307,Unidentified
+W0308,Unidentified
+W0309,Centralized exchange
+W0310,Other identified
+W0311,Unidentified
+W0312,Unidentified
+W0313,Unidentified
+W0314,Unidentified
+W0315,Unidentified
+W0316,Bridge
+W0317,Other identified
+W0318,Centralized exchange
+W0319,Unidentified
+W0320,Unidentified
+W0321,Other identified
+W0322,Unidentified
+W0323,Unidentified
+W0324,Unidentified
+W0325,Unidentified
+W0326,Unidentified
+W0327,Centralized exchange
+W0328,Other identified
+W0329,DeFi/token contracts
+W0330,Unidentified
+W0331,Unidentified
+W0332,Centralized exchange
+W0333,Centralized exchange
+W0334,Unidentified
+W0335,Other identified
+W0336,Unidentified
+W0337,DeFi/token contracts
+W0338,Unidentified
+W0339,Unidentified
+W0340,Centralized exchange
+W0341,Unidentified
+W0342,Bridge
+W0343,Centralized exchange
+W0344,Other identified
+W0345,DeFi/token contracts
+W0346,Other identified
+W0347,Unidentified
+W0348,DeFi/token contracts
+W0349,Unidentified
+W0350,Unidentified
+W0351,Unidentified
+W0352,Unidentified
+W0353,Unidentified
+W0354,Unidentified
+W0355,DeFi/token contracts
+W0356,Unidentified
+W0357,Centralized exchange
+W0358,Unidentified
+W0359,Centralized exchange
+W0360,Unidentified
+W0361,Unidentified
+W0362,Unidentified
+W0363,Other identified
+W0364,DeFi/token contracts
+W0365,Other identified
+W0366,Unidentified
+W0367,Centralized exchange
+W0368,Centralized exchange
+W0369,Unidentified
+W0370,Other identified
+W0371,Unidentified
+W0372,Unidentified
+W0373,Unidentified
+W0374,DeFi/token contracts
+W0375,Other identified
+W0376,Unidentified
+W0377,Unidentified
+W0378,Other identified
+W0379,Unidentified
+W0380,Unidentified
+W0381,DeFi/token contracts
+W0382,Other identified
+W0383,Other identified
+W0384,Unidentified
+W0385,Bridge
+W0386,DeFi/token contracts
+W0387,Unidentified
+W0388,Bridge
+W0389,Unidentified
+W0390,Unidentified
+W0391,Unidentified
+W0392,Centralized exchange
+W0393,Bridge
+W0394,Unidentified
+W0395,Unidentified
+W0396,Centralized exchange
+W0397,Unidentified
+W0398,Unidentified
+W0399,Unidentified
+W0400,DeFi/token contracts
+W0401,Other identified
+W0402,Unidentified
+W0403,Centralized exchange
+W0404,Bridge
+W0405,Unidentified
+W0406,Market maker
+W0407,Other identified
+W0408,Unidentified
+W0409,Unidentified
+W0410,Market maker
+W0411,Centralized exchange
+W0412,Unidentified
+W0413,Centralized exchange
+W0414,DeFi/token contracts
+W0415,Unidentified
+W0416,Other identified
+W0417,Unidentified
+W0418,Unidentified
+W0419,Unidentified
+W0420,DeFi/token contracts
+W0421,DeFi/token contracts
+W0422,Other identified
+W0423,Bridge
+W0424,DeFi/token contracts
+W0425,Unidentified
+W0426,DeFi/token contracts
+W0427,Unidentified
+W0428,Unidentified
+W0429,DeFi/token contracts
+W0430,Other identified
+W0431,Centralized exchange
+W0432,Centralized exchange
+W0433,Other identified
+W0434,Unidentified
+W0435,Unidentified
+W0436,Market maker
+W0437,Unidentified
+W0438,Unidentified
+W0439,Unidentified
+W0440,DeFi/token contracts
+W0441,Unidentified
+W0442,DeFi/token contracts
+W0443,Unidentified
+W0444,Unidentified
+W0445,Unidentified
+W0446,Unidentified
+W0447,Unidentified
+W0448,Market maker
+W0449,Market maker
+W0450,Bridge
+W0451,Centralized exchange
+W0452,Unidentified
+W0453,Unidentified
+W0454,Unidentified
+W0455,DeFi/token contracts
+W0456,Unidentified
+W0457,Unidentified
+W0458,Unidentified
+W0459,Unidentified
+W0460,DeFi/token contracts
+W0461,Centralized exchange
+W0462,Unidentified
+W0463,Unidentified
+W0464,DeFi/token contracts
+W0465,Unidentified
+W0466,Unidentified
+W0467,DeFi/token contracts
+W0468,Unidentified
+W0469,Unidentified
+W0470,Centralized exchange
+W0471,Unidentified
+W0472,Unidentified
+W0473,Unidentified
+W0474,Unidentified
+W0475,DeFi/token contracts
+W0476,Centralized exchange
+W0477,Unidentified
+W0478,DeFi/token contracts
+W0479,Unidentified
+W0480,Unidentified
+W0481,Unidentified
+W0482,Other identified
+W0483,Centralized exchange
+W0484,Unidentified
+W0485,Unidentified
+W0486,Unidentified
+W0487,Bridge
+W0488,Unidentified
+W0489,Unidentified
+W0490,Unidentified
+W0491,Market maker
+W0492,Other identified
+W0493,DeFi/token contracts
+W0494,Unidentified
+W0495,Unidentified
+W0496,Unidentified
+W0497,Unidentified
+W0498,Unidentified
+W0499,Unidentified
+W0500,Other identified
+W0501,DeFi/token contracts
+W0502,Unidentified
+W0503,Unidentified
+W0504,Bridge
+W0505,Centralized exchange
+W0506,Unidentified
+W0507,Unidentified
+W0508,Unidentified
+W0509,Unidentified
+W0510,Market maker
+W0511,Centralized exchange
+W0512,Centralized exchange
+W0513,Unidentified
+W0514,Unidentified
+W0515,DeFi/token contracts
+W0516,Unidentified
+W0517,Unidentified
+W0518,Centralized exchange
+W0519,DeFi/token contracts
+W0520,Unidentified
+W0521,DeFi/token contracts
+W0522,Centralized exchange
+W0523,Unidentified
+W0524,DeFi/token contracts
+W0525,Unidentified
+W0526,DeFi/token contracts
+W0527,DeFi/token contracts
+W0528,Other identified
+W0529,Unidentified
+W0530,DeFi/token contracts
+W0531,Unidentified
+W0532,Centralized exchange
+W0533,Unidentified
+W0534,Unidentified
+W0535,Unidentified
+W0536,Unidentified
+W0537,Centralized exchange
+W0538,Other identified
+W0539,Centralized exchange
+W0540,Unidentified
+W0541,Bridge
+W0542,Unidentified
+W0543,Unidentified
+W0544,Other identified
+W0545,Unidentified
+W0546,Unidentified
+W0547,Unidentified
+W0548,Unidentified
+W0549,Unidentified
+W0550,Centralized exchange
+W0551,Unidentified
+W0552,Bridge
+W0553,DeFi/token contracts
+W0554,Unidentified
+W0555,Centralized exchange
+W0556,Market maker
+W0557,Unidentified
+W0558,Other identified
+W0559,DeFi/token contracts
+W0560,Centralized exchange
+W0561,Unidentified
+W0562,Unidentified
+W0563,Unidentified
+W0564,Centralized exchange
+W0565,Unidentified
+W0566,Unidentified
+W0567,Unidentified
+W0568,Unidentified
+W0569,Other identified
+W0570,Unidentified
+W0571,Unidentified
+W0572,Other identified
+W0573,Other identified
+W0574,DeFi/token contracts
+W0575,DeFi/token contracts
+W0576,Unidentified
+W0577,Centralized exchange
+W0578,Centralized exchange
+W0579,Unidentified
+W0580,Other identified
+W0581,Unidentified
+W0582,Centralized exchange
+W0583,Other identified
+W0584,Unidentified
+W0585,Centralized exchange
+W0586,Unidentified
+W0587,Unidentified
+W0588,Unidentified
+W0589,Other identified
+W0590,Other identified
+W0591,Other identified
+W0592,Unidentified
+W0593,Unidentified
+W0594,Bridge
+W0595,DeFi/token contracts
+W0596,Unidentified
+W0597,Unidentified
+W0598,Unidentified
+W0599,Unidentified
+W0600,Unidentified
+W0601,Unidentified
+W0602,Unidentified
+W0603,Unidentified
+W0604,Unidentified
+W0605,Centralized exchange
+W0606,Unidentified
+W0607,Unidentified
+W0608,Other identified
+W0609,Unidentified
+W0610,DeFi/token contracts
+W0611,Unidentified
+W0612,Unidentified
+W0613,Other identified
+W0614,DeFi/token contracts
+W0615,DeFi/token contracts
+W0616,Other identified
+W0617,Unidentified
+W0618,Bridge
+W0619,Unidentified
+W0620,Unidentified
+W0621,Unidentified
+W0622,Other identified
+W0623,Bridge
+W0624,Other identified
+W0625,Unidentified
+W0626,DeFi/token contracts
+W0627,Unidentified
+W0628,Centralized exchange
+W0629,Unidentified
+W0630,Other identified
+W0631,Centralized exchange
+W0632,Market maker
+W0633,Unidentified
+W0634,DeFi/token contracts
+W0635,Unidentified
+W0636,DeFi/token contracts
+W0637,Unidentified
+W0638,Centralized exchange
+W0639,Other identified
+W0640,Unidentified
+W0641,Unidentified
+W0642,Unidentified
+W0643,DeFi/token contracts
+W0644,Unidentified
+W0645,Other identified
+W0646,Other identified
+W0647,Other identified
+W0648,Unidentified
+W0649,Other identified
+W0650,Market maker
+W0651,Centralized exchange
+W0652,Unidentified
+W0653,Unidentified
+W0654,Unidentified
+W0655,Other identified
+W0656,Unidentified
+W0657,DeFi/token contracts
+W0658,Other identified
+W0659,Unidentified
+W0660,Unidentified
+W0661,DeFi/token contracts
+W0662,Unidentified
+W0663,Other identified
+W0664,Unidentified
+W0665,Unidentified
+W0666,Unidentified
+W0667,Unidentified
+W0668,Unidentified
+W0669,DeFi/token contracts
+W0670,Unidentified
+W0671,Unidentified
+W0672,Unidentified
+W0673,Unidentified
+W0674,DeFi/token contracts
+W0675,Other identified
+W0676,Unidentified
+W0677,Unidentified
+W0678,Unidentified
+W0679,DeFi/token contracts
+W0680,Unidentified
+W0681,Centralized exchange
+W0682,Unidentified
+W0683,Unidentified
+W0684,Other identified
+W0685,Centralized exchange
+W0686,Unidentified
+W0687,Other identified
+W0688,Unidentified
+W0689,Bridge
+W0690,DeFi/token contracts
+W0691,Unidentified
+W0692,Centralized exchange
+W0693,Unidentified
+W0694,DeFi/token contracts
+W0695,Unidentified
+W0696,Unidentified
+W0697,Unidentified
+W0698,Centralized exchange
+W0699,Unidentified
+W0700,Unidentified
+W0701,Bridge
+W0702,Unidentified
+W0703,DeFi/token contracts
+W0704,Unidentified
+W0705,Unidentified
+W0706,Other identified
+W0707,Unidentified
+W0708,Bridge
+W0709,Unidentified
+W0710,Centralized exchange
+W0711,DeFi/token contracts
+W0712,Unidentified
+W0713,DeFi/token contracts
+W0714,DeFi/token contracts
+W0715,Unidentified
+W0716,Unidentified
+W0717,Unidentified
+W0718,Other identified
+W0719,Centralized exchange
+W0720,Unidentified
+W0721,Unidentified
+W0722,Unidentified
+W0723,Unidentified
+W0724,Unidentified
+W0725,Unidentified
+W0726,Bridge
+W0727,Centralized exchange
+W0728,Unidentified
+W0729,Unidentified
+W0730,Unidentified
+W0731,Other identified
+W0732,Unidentified
+W0733,Unidentified
+W0734,DeFi/token contracts
+W0735,Unidentified
+W0736,Other identified
+W0737,Unidentified
+W0738,Unidentified
+W0739,Unidentified
+W0740,Unidentified
+W0741,Unidentified
+W0742,Unidentified
+W0743,Centralized exchange
+W0744,Centralized exchange
+W0745,Unidentified
+W0746,Centralized exchange
+W0747,Unidentified
+W0748,Unidentified
+W0749,Unidentified
+W0750,Unidentified
+W0751,Other identified
+W0752,Unidentified
+W0753,Unidentified
+W0754,DeFi/token contracts
+W0755,Unidentified
+W0756,Unidentified
+W0757,Unidentified
+W0758,DeFi/token contracts
+W0759,Centralized exchange
+W0760,Bridge
+W0761,Other identified
+W0762,Other identified
+W0763,Unidentified
+W0764,Bridge
+W0765,DeFi/token contracts
+W0766,Unidentified
+W0767,Unidentified
+W0768,Unidentified
+W0769,Centralized exchange
+W0770,DeFi/token contracts
+W0771,Centralized exchange
+W0772,Unidentified
+W0773,Other identified
+W0774,Centralized exchange
+W0775,Unidentified
+W0776,Centralized exchange
+W0777,Unidentified
+W0778,Centralized exchange
+W0779,Unidentified
+W0780,Unidentified
+W0781,Unidentified
+W0782,Bridge
+W0783,Centralized exchange
+W0784,Unidentified
+W0785,Unidentified
+W0786,Centralized exchange
+W0787,Unidentified
+W0788,Unidentified
+W0789,Unidentified
+W0790,Unidentified
+W0791,Other identified
+W0792,Centralized exchange
+W0793,Unidentified
+W0794,Unidentified
+W0795,Other identified
+W0796,Unidentified
+W0797,Unidentified
+W0798,Unidentified
+W0799,Unidentified
+W0800,Bridge
+W0801,Other identified
+W0802,Bridge
+W0803,Unidentified
+W0804,Market maker
+W0805,Unidentified
+W0806,Unidentified
+W0807,Other identified
+W0808,Unidentified
+W0809,Unidentified
+W0810,Other identified
+W0811,Unidentified
+W0812,Unidentified
+W0813,DeFi/token contracts
+W0814,Unidentified
+W0815,Unidentified
+W0816,Unidentified
+W0817,DeFi/token contracts
+W0818,DeFi/token contracts
+W0819,Other identified
+W0820,Unidentified
+W0821,Other identified
+W0822,Other identified
+W0823,Unidentified
+W0824,Unidentified
+W0825,DeFi/token contracts
+W0826,Unidentified
+W0827,Unidentified
+W0828,Bridge
+W0829,Unidentified
+W0830,DeFi/token contracts
+W0831,Market maker
+W0832,Unidentified
+W0833,Unidentified
+W0834,Unidentified
+W0835,Unidentified
+W0836,Unidentified
+W0837,Other identified
+W0838,DeFi/token contracts
+W0839,Centralized exchange
+W0840,Unidentified
+W0841,Unidentified
+W0842,Unidentified
+W0843,Other identified
+W0844,Other identified
+W0845,Unidentified
+W0846,Unidentified
+W0847,Unidentified
+W0848,DeFi/token contracts
+W0849,Unidentified
+W0850,Unidentified
+W0851,DeFi/token contracts
+W0852,Unidentified
+W0853,Unidentified
+W0854,Other identified
+W0855,Unidentified
+W0856,Unidentified
+W0857,Unidentified
+W0858,Unidentified
+W0859,Other identified
+W0860,Centralized exchange
+W0861,Centralized exchange
+W0862,Unidentified
+W0863,DeFi/token contracts
+W0864,DeFi/token contracts
+W0865,Other identified
+W0866,Centralized exchange
+W0867,Market maker
+W0868,Market maker
+W0869,Bridge
+W0870,Unidentified
+W0871,Other identified
+W0872,Unidentified
+W0873,Unidentified
+W0874,Unidentified
+W0875,Other identified
+W0876,DeFi/token contracts
+W0877,DeFi/token contracts
+W0878,Unidentified
+W0879,Bridge
+W0880,Unidentified
+W0881,Unidentified
+W0882,Unidentified
+W0883,Other identified
+W0884,Other identified
+W0885,Unidentified
+W0886,Unidentified
+W0887,Unidentified
+W0888,Centralized exchange
+W0889,Unidentified
+W0890,Unidentified
+W0891,Unidentified
+W0892,Other identified
+W0893,DeFi/token contracts
+W0894,Other identified
+W0895,Unidentified
+W0896,Other identified
+W0897,Other identified
+W0898,Bridge
+W0899,Centralized exchange
+W0900,Unidentified
+W0901,Centralized exchange
+W0902,Bridge
+W0903,Centralized exchange
+W0904,Unidentified
+W0905,Centralized exchange
+W0906,Unidentified
+W0907,Unidentified
+W0908,Other identified
+W0909,Unidentified
+W0910,Other identified
+W0911,Unidentified
+W0912,Bridge
+W0913,Unidentified
+W0914,Centralized exchange
+W0915,Unidentified
+W0916,Other identified
+W0917,Unidentified
+W0918,Unidentified
+W0919,DeFi/token contracts
+W0920,Centralized exchange
+W0921,Unidentified
+W0922,Unidentified
+W0923,Unidentified
+W0924,Market maker
+W0925,Unidentified
+W0926,Unidentified
+W0927,Centralized exchange
+W0928,Unidentified
+W0929,Other identified
+W0930,Bridge
+W0931,Bridge
+W0932,Unidentified
+W0933,Other identified
+W0934,Unidentified
+W0935,DeFi/token contracts
+W0936,Unidentified
+W0937,Unidentified
+W0938,Unidentified
+W0939,Other identified
+W0940,Unidentified
+W0941,Bridge
+W0942,Unidentified
+W0943,Unidentified
+W0944,Bridge
+W0945,Other identified
+W0946,Unidentified
+W0947,Unidentified
+W0948,DeFi/token contracts
+W0949,DeFi/token contracts
+W0950,Other identified
+W0951,Unidentified
+W0952,Unidentified
+W0953,Unidentified
+W0954,Other identified
+W0955,Other identified
+W0956,Other identified
+W0957,Bridge
+W0958,DeFi/token contracts
+W0959,Centralized exchange
+W0960,Centralized exchange
+W0961,Centralized exchange
+W0962,DeFi/token contracts
+W0963,Unidentified
+W0964,Market maker
+W0965,Unidentified
+W0966,Unidentified
+W0967,Other identified
+W0968,Unidentified
+W0969,Unidentified
+W0970,Centralized exchange
+W0971,Unidentified
+W0972,Unidentified
+W0973,Unidentified
+W0974,Unidentified
+W0975,Centralized exchange
+W0976,Unidentified
+W0977,Other identified
+W0978,Centralized exchange
+W0979,Centralized exchange
+W0980,Other identified
+W0981,Unidentified
+W0982,Unidentified
+W0983,Centralized exchange
+W0984,Unidentified
+W0985,Unidentified
+W0986,Bridge
+W0987,Bridge
+W0988,Unidentified
+W0989,Unidentified
+W0990,Other identified
+W0991,Bridge
+W0992,Unidentified
+W0993,DeFi/token contracts
+W0994,Unidentified
+W0995,Unidentified
+W0996,Unidentified
+W0997,Unidentified
+W0998,Unidentified
+W0999,Market maker
+W1000,DeFi/token contracts

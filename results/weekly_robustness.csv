@@ -1,0 +1,85 @@
+panel,specification,category,estimand,imbalance_threshold,balanced_pct
+Baseline,Baseline (observed),Centralized exchange,observed,0.1,66.4534627260697
+Baseline,Baseline (observed),Market maker,observed,0.1,97.3619126133553
+Baseline,Baseline (observed),DeFi/token contracts,observed,0.1,83.0471745290882
+Baseline,Baseline (observed),Bridge,observed,0.1,40.0185414091471
+Baseline,Baseline (observed),Other identified,observed,0.1,69.5252039322317
+Baseline,Baseline (observed),Unidentified,observed,0.1,69.7805616625876
+Baseline,Baseline (observed),All,observed,0.1,70.1594211661326
+A,"Ranks 1,001-10,000",Centralized exchange,observed,0.1,62.5239820933703
+A,"Ranks 1,001-10,000",Market maker,observed,0.1,92.6532769556025
+A,"Ranks 1,001-10,000",DeFi/token contracts,observed,0.1,66.1804430037817
+A,"Ranks 1,001-10,000",Bridge,observed,0.1,28.6271727562966
+A,"Ranks 1,001-10,000",Other identified,observed,0.1,55.7052631578947
+A,"Ranks 1,001-10,000",Unidentified,observed,0.1,56.7319909711945
+A,"Ranks 1,001-10,000",All,observed,0.1,57.7805538025295
+A,Stablecoin activity,Centralized exchange,observed,0.1,68.1638696939783
+A,Stablecoin activity,Market maker,observed,0.1,94.4157882933393
+A,Stablecoin activity,DeFi/token contracts,observed,0.1,71.4378364355665
+A,Stablecoin activity,Bridge,observed,0.1,50.3637381085618
+A,Stablecoin activity,Other identified,observed,0.1,74.1775366501212
+A,Stablecoin activity,Unidentified,observed,0.1,72.6018519851956
+A,Stablecoin activity,All,observed,0.1,72.174604271791
+A,Combined activity,Centralized exchange,observed,0.1,68.9795918367347
+A,Combined activity,Market maker,observed,0.1,94.0751190266267
+A,Combined activity,DeFi/token contracts,observed,0.1,82.0376087566657
+A,Combined activity,Bridge,observed,0.1,40.7258064516129
+A,Combined activity,Other identified,observed,0.1,67.3985938345051
+A,Combined activity,Unidentified,observed,0.1,65.2096549589974
+A,Combined activity,All,observed,0.1,67.5927463062606
+A,Stablecoin value,Centralized exchange,observed,0.1,65.8543557493032
+A,Stablecoin value,Market maker,observed,0.1,89.1582363046383
+A,Stablecoin value,DeFi/token contracts,observed,0.1,76.0805814101747
+A,Stablecoin value,Bridge,observed,0.1,35.2914798206278
+A,Stablecoin value,Other identified,observed,0.1,72.174297721743
+A,Stablecoin value,Unidentified,observed,0.1,87.3685771728025
+A,Stablecoin value,All,observed,0.1,80.6104498839734
+B,No $1 threshold,Centralized exchange,observed,0.1,67.0694245340979
+B,No $1 threshold,Market maker,observed,0.1,96.4617583988563
+B,No $1 threshold,DeFi/token contracts,observed,0.1,81.3462536771068
+B,No $1 threshold,Bridge,observed,0.1,37.5
+B,No $1 threshold,Other identified,observed,0.1,73.9161336176262
+B,No $1 threshold,Unidentified,observed,0.1,69.6958559220803
+B,No $1 threshold,All,observed,0.1,70.2069283290747
+B,Balance definition I < 0.05,Centralized exchange,observed,0.05,53.8045875606528
+B,Balance definition I < 0.05,Market maker,observed,0.05,95.0123660346249
+B,Balance definition I < 0.05,DeFi/token contracts,observed,0.05,81.2302050341724
+B,Balance definition I < 0.05,Bridge,observed,0.05,31.8294190358467
+B,Balance definition I < 0.05,Other identified,observed,0.05,59.0253085128634
+B,Balance definition I < 0.05,Unidentified,observed,0.05,59.1280540921724
+B,Balance definition I < 0.05,All,observed,0.05,60.7916641473688
+B,Balance definition I < 0.2,Centralized exchange,observed,0.2,76.1910013233348
+B,Balance definition I < 0.2,Market maker,observed,0.2,98.8870568837593
+B,Balance definition I < 0.2,DeFi/token contracts,observed,0.2,84.5140856809468
+B,Balance definition I < 0.2,Bridge,observed,0.2,51.6996291718171
+B,Balance definition I < 0.2,Other identified,observed,0.2,79.4812800669316
+B,Balance definition I < 0.2,Unidentified,observed,0.2,78.4875762226739
+B,Balance definition I < 0.2,All,observed,0.2,78.1425721023036
+C,Logit-normal (primary model),Centralized exchange,standardized,0.1,51.258195100652905
+C,Logit-normal (primary model),Market maker,standardized,0.1,87.3399207297751
+C,Logit-normal (primary model),DeFi/token contracts,standardized,0.1,85.6082017824517
+C,Logit-normal (primary model),Bridge,standardized,0.1,46.2337953499389
+C,Logit-normal (primary model),Other identified,standardized,0.1,55.823987550780096
+C,Logit-normal (primary model),Unidentified,standardized,0.1,66.712498389537
+C,Logit-normal (primary model),All,standardized,0.1,64.7964368717442
+C,Ordered beta,Centralized exchange,standardized,0.1,35.1951589248366
+C,Ordered beta,Market maker,standardized,0.1,71.48573743504329
+C,Ordered beta,DeFi/token contracts,standardized,0.1,55.1243848590809
+C,Ordered beta,Bridge,standardized,0.1,24.3864024011414
+C,Ordered beta,Other identified,standardized,0.1,29.620868996897997
+C,Ordered beta,Unidentified,standardized,0.1,54.756501091727905
+C,Ordered beta,All,standardized,0.1,47.6411719688818
+C,Gamma on odds,Centralized exchange,standardized,0.1,48.7700690893972
+C,Gamma on odds,Market maker,standardized,0.1,86.5516981594062
+C,Gamma on odds,DeFi/token contracts,standardized,0.1,84.2039280619382
+C,Gamma on odds,Bridge,standardized,0.1,45.079463227112896
+C,Gamma on odds,Other identified,standardized,0.1,57.303548998514096
+C,Gamma on odds,Unidentified,standardized,0.1,68.7965453457396
+C,Gamma on odds,All,standardized,0.1,65.2132232923296
+C,Three-part beta,Centralized exchange,standardized,0.1,46.7867661026211
+C,Three-part beta,Market maker,standardized,0.1,79.5403142617732
+C,Three-part beta,DeFi/token contracts,standardized,0.1,76.8768671380645
+C,Three-part beta,Bridge,standardized,0.1,35.569198126611
+C,Three-part beta,Other identified,standardized,0.1,53.1138074115161
+C,Three-part beta,Unidentified,standardized,0.1,62.6082097086522
+C,Three-part beta,All,standardized,0.1,59.5914036156464

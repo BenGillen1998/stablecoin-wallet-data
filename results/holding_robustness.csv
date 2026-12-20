@@ -1,0 +1,61 @@
+panel,specification,category,reference,immediate_difference_pp,positive_log_median_ratio
+Baseline,Baseline,Centralized exchange,Bridge,-30.524964800969993,-3.8281094614684132
+Baseline,Baseline,Market maker,Bridge,8.385111132469099,-6.42174373366359
+Baseline,Baseline,DeFi/token contracts,Bridge,55.610121654067406,-2.1456153964803804
+Baseline,Baseline,Other identified,Bridge,-4.074052260970301,-5.2550473767150105
+Baseline,Baseline,Unidentified,Bridge,25.982789340662393,-3.94959113527771
+A,Top five excluded,Centralized exchange,Bridge,-30.589222644057543,-3.466670355940163
+A,Top five excluded,Market maker,Bridge,-9.631962893786401,-5.9126993575529
+A,Top five excluded,DeFi/token contracts,Bridge,56.322680107390305,-1.94862582200498
+A,Top five excluded,Other identified,Bridge,-5.926489681608899,-5.07232383423631
+A,Top five excluded,Unidentified,Bridge,21.686870472924397,-3.86513138557183
+A,Top three DeFi excluded,Centralized exchange,Bridge,-31.30867688023334,-3.822167140680894
+A,Top three DeFi excluded,Market maker,Bridge,8.391224370693003,-6.41789693841168
+A,Top three DeFi excluded,DeFi/token contracts,Bridge,68.3907888491221,-4.375046215797935
+A,Top three DeFi excluded,Other identified,Bridge,-5.533803013509896,-5.24942620478799
+A,Top three DeFi excluded,Unidentified,Bridge,25.763804725244498,-3.94628858770801
+A,Top two bridges excluded,Centralized exchange,Bridge,-47.48139544355435,-2.082776809206681
+A,Top two bridges excluded,Market maker,Bridge,-8.5700299670577,-4.67544366093121
+A,Top two bridges excluded,DeFi/token contracts,Bridge,38.65217059006489,-0.40416338399841023
+A,Top two bridges excluded,Other identified,Bridge,-21.000499002811402,-3.50951775571031
+A,Top two bridges excluded,Unidentified,Bridge,9.036392147234295,-2.20313359621342
+B,LIFO,Centralized exchange,Bridge,-27.490053895665984,-3.226482611363378
+B,LIFO,Market maker,Bridge,40.3019102177779,-5.0016645601004495
+B,LIFO,DeFi/token contracts,Bridge,59.226158974167205,-3.6950653020407187
+B,LIFO,Other identified,Bridge,-1.2272860568328987,-4.138984599758876
+B,LIFO,Unidentified,Bridge,25.029224249131897,-3.43867256598283
+B,Proportional,Centralized exchange,Bridge,-27.490053895665984,-3.842744277691715
+B,Proportional,Market maker,Bridge,40.3019102177779,-5.41729617704494
+B,Proportional,DeFi/token contracts,Bridge,59.226158974167205,-2.08868195324923
+B,Proportional,Other identified,Bridge,-1.2272860568328987,-5.1049280147319305
+B,Proportional,Unidentified,Bridge,25.029224249131897,-3.92946726082446
+B,Age priority,Centralized exchange,Bridge,-25.28152570289803,-3.5410569758422903
+B,Age priority,Market maker,Bridge,13.9945321901567,-6.15274286082542
+B,Age priority,DeFi/token contracts,Bridge,48.577449647406695,-3.535807543932217
+B,Age priority,Other identified,Bridge,-2.9411204302729033,-5.02701700287923
+B,Age priority,Unidentified,Bridge,30.059257203268604,-3.75598568117157
+B,Block-priority FIFO,Centralized exchange,Bridge,-27.490053895665984,-3.788351322581731
+B,Block-priority FIFO,Market maker,Bridge,40.3019102177779,-5.30584863454249
+B,Block-priority FIFO,DeFi/token contracts,Bridge,59.226158974167205,-1.8916023646937798
+B,Block-priority FIFO,Other identified,Bridge,-1.2272860568328987,-5.2101579194161705
+B,Block-priority FIFO,Unidentified,Bridge,25.029224249131897,-3.93281229243156
+C,Probit,Centralized exchange,Bridge,-31.7566177695403,-3.8281094614684132
+C,Probit,Market maker,Bridge,7.425670137767902,-6.42174373366359
+C,Probit,DeFi/token contracts,Bridge,51.889287000441,-2.1456153964803804
+C,Probit,Other identified,Bridge,-3.641799548844599,-5.2550473767150105
+C,Probit,Unidentified,Bridge,24.543172792396298,-3.94959113527771
+C,Complementary log-log,Centralized exchange,Bridge,-29.312665922701473,-3.8281094614684132
+C,Complementary log-log,Market maker,Bridge,13.617564735592005,-6.42174373366359
+C,Complementary log-log,DeFi/token contracts,Bridge,50.124053919888794,-2.1456153964803804
+C,Complementary log-log,Other identified,Bridge,-4.911968963702197,-5.2550473767150105
+C,Complementary log-log,Unidentified,Bridge,27.478972072008,-3.94959113527771
+D,Log-logistic,Centralized exchange,Bridge,-30.524964800969993,-4.131942902729075
+D,Log-logistic,Market maker,Bridge,8.385111132469099,-6.79740564060424
+D,Log-logistic,DeFi/token contracts,Bridge,55.610121654067406,-2.59442898389864
+D,Log-logistic,Other identified,Bridge,-4.074052260970301,-5.44604761340225
+D,Log-logistic,Unidentified,Bridge,25.982789340662393,-3.9282625798261
+D,Weibull,Centralized exchange,Bridge,-30.524964800969993,-4.251143683462991
+D,Weibull,Market maker,Bridge,8.385111132469099,-6.78392916979873
+D,Weibull,DeFi/token contracts,Bridge,55.610121654067406,-2.991187093059926
+D,Weibull,Other identified,Bridge,-4.074052260970301,-3.979964991341536
+D,Weibull,Unidentified,Bridge,25.982789340662393,-3.70696853398632
